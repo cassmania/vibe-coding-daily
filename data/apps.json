@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20T18:00:46.483Z",
+  "fetched_at": "2026-12-20T21:11:53.548Z",
   "total": 232,
   "sections": {
     "daily_new": [
@@ -11,13 +11,13 @@
         "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
         "description_ko": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
         "language": "Swift",
-        "stars": 1407,
-        "forks": 102,
+        "stars": 1417,
+        "forks": 104,
         "topics": [],
         "category": "시스템·모니터링",
-        "pushed_at": "2026-12-20T17:56:51Z",
+        "pushed_at": "2026-12-20T19:04:26Z",
         "created_at": "2026-12-12T11:38:12Z",
-        "updated_at": "2026-12-20T17:57:34Z",
+        "updated_at": "2026-12-20T21:08:47Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/99124359?v=4",
         "owner_login": "huami1314",
         "license": "GPL-3.0",
@@ -144,8 +144,8 @@
         "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
         "description_ko": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
         "language": "TypeScript",
-        "stars": 263,
-        "forks": 511,
+        "stars": 272,
+        "forks": 513,
         "topics": [
           "agents",
           "ai-agent",
@@ -168,9 +168,9 @@
           "windows"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T17:59:31Z",
+        "pushed_at": "2026-12-20T21:09:43Z",
         "created_at": "2026-12-03T22:49:52Z",
-        "updated_at": "2026-12-20T17:43:58Z",
+        "updated_at": "2026-12-20T20:20:57Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/370485008?v=4",
         "owner_login": "dreamshiftdev",
         "license": "MIT",
@@ -184,13 +184,13 @@
         "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
         "description_ko": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
         "language": "C++",
-        "stars": 8075,
-        "forks": 515,
+        "stars": 8086,
+        "forks": 516,
         "topics": [],
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T17:05:09Z",
         "created_at": "2026-12-02T08:36:55Z",
-        "updated_at": "2026-12-20T17:01:35Z",
+        "updated_at": "2026-12-20T20:44:09Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/100222176?v=4",
         "owner_login": "mxhm11cr",
         "license": "Apache-2.0",
@@ -204,7 +204,7 @@
         "description": "Native Windows 11 Taskbar Styler, PBR Docks, Modular Desktop Widgets & Live Wallpaper Engine in Rust & C++",
         "description_ko": "Native Windows 11 Taskbar Styler, PBR Docks, Modular Desktop Widgets & Live Wallpaper Engine in Rust & C++",
         "language": "Rust",
-        "stars": 65,
+        "stars": 66,
         "forks": 5,
         "topics": [
           "customization",
@@ -219,7 +219,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-19T10:07:22Z",
         "created_at": "2026-11-22T13:48:16Z",
-        "updated_at": "2026-12-20T01:06:49Z",
+        "updated_at": "2026-12-20T20:43:59Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/218135448?v=4",
         "owner_login": "Shreyas123g",
         "license": "GPL-3.0",
@@ -233,15 +233,15 @@
         "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "description_ko": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "language": "C++",
-        "stars": 8023,
-        "forks": 658,
+        "stars": 8033,
+        "forks": 659,
         "topics": [
           "krispy-tools"
         ],
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-14T19:58:32Z",
         "created_at": "2026-11-16T19:28:29Z",
-        "updated_at": "2026-12-20T17:21:14Z",
+        "updated_at": "2026-12-20T21:02:46Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
         "owner_login": "krisgfx9",
         "license": "GPL-3.0",
@@ -255,8 +255,8 @@
         "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
         "description_ko": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
         "language": "Rust",
-        "stars": 16555,
-        "forks": 980,
+        "stars": 16691,
+        "forks": 987,
         "topics": [
           "archive-manager",
           "desktop-app",
@@ -280,9 +280,9 @@
           "windows-explorer"
         ],
         "category": "윈도우 유틸",
-        "pushed_at": "2026-12-20T17:36:09Z",
+        "pushed_at": "2026-12-20T20:48:12Z",
         "created_at": "2026-11-07T19:58:59Z",
-        "updated_at": "2026-12-20T17:59:45Z",
+        "updated_at": "2026-12-20T21:11:02Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
         "owner_login": "gelenmedya",
         "license": "MIT",
@@ -296,7 +296,7 @@
         "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
         "description_ko": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
         "language": "TypeScript",
-        "stars": 2780,
+        "stars": 2783,
         "forks": 164,
         "topics": [
           "agent-skills",
@@ -323,7 +323,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-20T07:44:27Z",
         "created_at": "2026-11-03T17:45:18Z",
-        "updated_at": "2026-12-20T17:06:34Z",
+        "updated_at": "2026-12-20T20:24:21Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
         "owner_login": "andrew-babo",
         "license": "MIT",
@@ -337,8 +337,8 @@
         "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
         "description_ko": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
         "language": "Rust",
-        "stars": 26109,
-        "forks": 2139,
+        "stars": 26123,
+        "forks": 2141,
         "topics": [
           "bittorrent-client",
           "debrid",
@@ -362,9 +362,9 @@
           "yt-dlp"
         ],
         "category": "윈도우 유틸",
-        "pushed_at": "2026-12-20T17:57:16Z",
+        "pushed_at": "2026-12-20T21:07:13Z",
         "created_at": "2026-10-29T01:25:19Z",
-        "updated_at": "2026-12-20T17:53:18Z",
+        "updated_at": "2026-12-20T21:11:21Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/1832078?v=4",
         "owner_login": "anefzaoui",
         "license": "GPL-3.0",
@@ -378,13 +378,13 @@
         "description": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer.",
         "description_ko": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer.",
         "language": "Python",
-        "stars": 5582,
+        "stars": 5584,
         "forks": 578,
         "topics": [],
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-18T17:52:07Z",
         "created_at": "2026-10-25T14:41:34Z",
-        "updated_at": "2026-12-20T17:15:52Z",
+        "updated_at": "2026-12-20T19:25:58Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/39777629?v=4",
         "owner_login": "interplains",
         "license": "Apache-2.0",
@@ -400,7 +400,7 @@
         "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
         "description_ko": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
         "language": "Python",
-        "stars": 341285,
+        "stars": 341309,
         "forks": 29262,
         "topics": [
           "awesome",
@@ -413,7 +413,7 @@
         "category": "기타",
         "pushed_at": "2026-12-19T14:27:41Z",
         "created_at": "2014-06-27T21:00:06Z",
-        "updated_at": "2026-12-20T17:58:06Z",
+        "updated_at": "2026-12-20T21:04:01Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/652070?v=4",
         "owner_login": "vinta",
         "license": "NOASSERTION"
@@ -426,8 +426,8 @@
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "description_ko": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "language": null,
-        "stars": 267468,
-        "forks": 15160,
+        "stars": 267505,
+        "forks": 15161,
         "topics": [
           "awesome",
           "awesome-list",
@@ -452,7 +452,7 @@
         "category": "파일 관리",
         "pushed_at": "2024-11-19T14:00:38Z",
         "created_at": "2018-06-23T10:43:14Z",
-        "updated_at": "2026-12-20T17:58:14Z",
+        "updated_at": "2026-12-20T21:10:35Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/31127917?v=4",
         "owner_login": "trimstray",
         "license": "MIT"
@@ -465,8 +465,8 @@
         "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
         "description_ko": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
         "language": "Batchfile",
-        "stars": 204015,
-        "forks": 19115,
+        "stars": 204029,
+        "forks": 19116,
         "topics": [
           "activator",
           "hwid",
@@ -488,7 +488,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-11-11T14:30:12Z",
         "created_at": "2020-01-12T23:03:34Z",
-        "updated_at": "2026-12-20T17:58:21Z",
+        "updated_at": "2026-12-20T20:55:08Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/59795046?v=4",
         "owner_login": "massgravel",
         "license": "GPL-3.0"
@@ -501,8 +501,8 @@
         "description": "Python tool for converting files and office documents to Markdown.",
         "description_ko": "Python tool for converting files and office documents to Markdown.",
         "language": "Python",
-        "stars": 203099,
-        "forks": 15599,
+        "stars": 203122,
+        "forks": 15603,
         "topics": [
           "autogen",
           "autogen-extension",
@@ -515,7 +515,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-14T08:12:46Z",
         "created_at": "2024-11-13T19:56:40Z",
-        "updated_at": "2026-12-20T17:59:28Z",
+        "updated_at": "2026-12-20T20:57:33Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
         "owner_login": "microsoft",
         "license": "MIT"
@@ -528,8 +528,8 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 198515,
-        "forks": 12846,
+        "stars": 198675,
+        "forks": 12858,
         "topics": [
           "ade",
           "agent-ide",
@@ -553,9 +553,9 @@
           "yc-backed"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T17:58:46Z",
+        "pushed_at": "2026-12-20T21:02:11Z",
         "created_at": "2026-03-17T03:28:57Z",
-        "updated_at": "2026-12-20T17:58:47Z",
+        "updated_at": "2026-12-20T21:11:07Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
         "owner_login": "stablyai",
         "license": "MIT"
@@ -569,7 +569,7 @@
         "description_ko": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
         "language": "Dart",
         "stars": 181738,
-        "forks": 31526,
+        "forks": 31528,
         "topics": [
           "android",
           "app-framework",
@@ -594,7 +594,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T12:19:12Z",
         "created_at": "2015-03-06T22:54:58Z",
-        "updated_at": "2026-12-20T13:53:40Z",
+        "updated_at": "2026-12-20T18:39:40Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/14101776?v=4",
         "owner_login": "flutter",
         "license": "BSD-3-Clause"
@@ -607,8 +607,8 @@
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
         "description_ko": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
         "language": "Rust",
-        "stars": 166187,
-        "forks": 11888,
+        "stars": 166198,
+        "forks": 11887,
         "topics": [
           "clash",
           "clash-meta",
@@ -622,7 +622,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T05:01:01Z",
         "created_at": "2023-11-21T18:24:03Z",
-        "updated_at": "2026-12-20T17:39:18Z",
+        "updated_at": "2026-12-20T21:00:16Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/152534467?v=4",
         "owner_login": "clash-verge-rev",
         "license": "GPL-3.0"
@@ -635,8 +635,8 @@
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "description_ko": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "language": "Python",
-        "stars": 163401,
-        "forks": 25902,
+        "stars": 163405,
+        "forks": 25904,
         "topics": [
           "agent",
           "agentic-ai",
@@ -659,9 +659,9 @@
           "workflow"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T17:21:14Z",
+        "pushed_at": "2026-12-20T19:22:06Z",
         "created_at": "2023-04-12T07:40:24Z",
-        "updated_at": "2026-12-20T17:37:50Z",
+        "updated_at": "2026-12-20T20:55:51Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
         "owner_login": "langgenius",
         "license": "NOASSERTION"
@@ -674,7 +674,7 @@
         "description": "Master the command line, in one page",
         "description_ko": "Master the command line, in one page",
         "language": null,
-        "stars": 162961,
+        "stars": 162960,
         "forks": 14844,
         "topics": [
           "bash",
@@ -687,7 +687,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2024-06-25T18:13:44Z",
         "created_at": "2015-05-20T15:11:03Z",
-        "updated_at": "2026-12-20T17:11:39Z",
+        "updated_at": "2026-12-20T18:55:00Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/2058167?v=4",
         "owner_login": "jlevy",
         "license": null
@@ -700,8 +700,8 @@
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "description_ko": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "language": "Rust",
-        "stars": 162751,
-        "forks": 10566,
+        "stars": 162759,
+        "forks": 10568,
         "topics": [
           "ai-tools",
           "claude-code",
@@ -726,7 +726,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-20T15:28:33Z",
         "created_at": "2025-08-04T14:16:16Z",
-        "updated_at": "2026-12-20T17:59:45Z",
+        "updated_at": "2026-12-20T21:01:42Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/44939412?v=4",
         "owner_login": "farion1231",
         "license": "MIT"
@@ -739,13 +739,13 @@
         "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
         "description_ko": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
         "language": "TypeScript",
-        "stars": 159863,
-        "forks": 24809,
+        "stars": 159880,
+        "forks": 24811,
         "topics": [],
         "category": "AI·LLM",
         "pushed_at": "2026-12-19T22:05:14Z",
         "created_at": "2025-02-22T17:41:21Z",
-        "updated_at": "2026-12-20T17:47:31Z",
+        "updated_at": "2026-12-20T21:11:25Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
         "owner_login": "anthropics",
         "license": null
@@ -758,8 +758,8 @@
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
         "description_ko": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
         "language": "Python",
-        "stars": 157401,
-        "forks": 10525,
+        "stars": 157402,
+        "forks": 10526,
         "topics": [
           "agents",
           "chatgpt",
@@ -769,9 +769,9 @@
           "react-flow"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T00:22:29Z",
+        "pushed_at": "2026-12-20T21:11:14Z",
         "created_at": "2023-02-08T22:28:03Z",
-        "updated_at": "2026-12-20T17:24:23Z",
+        "updated_at": "2026-12-20T20:55:42Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/85702467?v=4",
         "owner_login": "langflow-ai",
         "license": "MIT"
@@ -786,8 +786,8 @@
         "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "description_ko": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
         "language": null,
-        "stars": 267468,
-        "forks": 15160,
+        "stars": 267505,
+        "forks": 15161,
         "topics": [
           "awesome",
           "awesome-list",
@@ -812,7 +812,7 @@
         "category": "파일 관리",
         "pushed_at": "2024-11-19T14:00:38Z",
         "created_at": "2018-06-23T10:43:14Z",
-        "updated_at": "2026-12-20T17:58:14Z",
+        "updated_at": "2026-12-20T21:10:35Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/31127917?v=4",
         "owner_login": "trimstray",
         "license": "MIT"
@@ -825,8 +825,8 @@
         "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
         "description_ko": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
         "language": "Batchfile",
-        "stars": 204015,
-        "forks": 19115,
+        "stars": 204029,
+        "forks": 19116,
         "topics": [
           "activator",
           "hwid",
@@ -848,7 +848,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-11-11T14:30:12Z",
         "created_at": "2020-01-12T23:03:34Z",
-        "updated_at": "2026-12-20T17:58:21Z",
+        "updated_at": "2026-12-20T20:55:08Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/59795046?v=4",
         "owner_login": "massgravel",
         "license": "GPL-3.0"
@@ -862,7 +862,7 @@
         "description_ko": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
         "language": "Dart",
         "stars": 181738,
-        "forks": 31526,
+        "forks": 31528,
         "topics": [
           "android",
           "app-framework",
@@ -887,7 +887,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T12:19:12Z",
         "created_at": "2015-03-06T22:54:58Z",
-        "updated_at": "2026-12-20T13:53:40Z",
+        "updated_at": "2026-12-20T18:39:40Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/14101776?v=4",
         "owner_login": "flutter",
         "license": "BSD-3-Clause"
@@ -900,8 +900,8 @@
         "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
         "description_ko": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
         "language": "Rust",
-        "stars": 166187,
-        "forks": 11888,
+        "stars": 166198,
+        "forks": 11887,
         "topics": [
           "clash",
           "clash-meta",
@@ -915,7 +915,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T05:01:01Z",
         "created_at": "2023-11-21T18:24:03Z",
-        "updated_at": "2026-12-20T17:39:18Z",
+        "updated_at": "2026-12-20T21:00:16Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/152534467?v=4",
         "owner_login": "clash-verge-rev",
         "license": "GPL-3.0"
@@ -928,7 +928,7 @@
         "description": "Master the command line, in one page",
         "description_ko": "Master the command line, in one page",
         "language": null,
-        "stars": 162961,
+        "stars": 162960,
         "forks": 14844,
         "topics": [
           "bash",
@@ -941,7 +941,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2024-06-25T18:13:44Z",
         "created_at": "2015-05-20T15:11:03Z",
-        "updated_at": "2026-12-20T17:11:39Z",
+        "updated_at": "2026-12-20T18:55:00Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/2058167?v=4",
         "owner_login": "jlevy",
         "license": null
@@ -954,8 +954,8 @@
         "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
         "description_ko": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
         "language": null,
-        "stars": 145241,
-        "forks": 34541,
+        "stars": 145243,
+        "forks": 34540,
         "topics": [
           "ai",
           "bolt",
@@ -981,7 +981,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-10-12T15:19:01Z",
         "created_at": "2025-03-05T16:38:29Z",
-        "updated_at": "2026-12-20T17:26:56Z",
+        "updated_at": "2026-12-20T20:51:22Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/185671340?v=4",
         "owner_login": "x1xhlol",
         "license": "GPL-3.0"
@@ -994,7 +994,7 @@
         "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
         "description_ko": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
         "language": "C",
-        "stars": 142606,
+        "stars": 142612,
         "forks": 8781,
         "topics": [
           "advanced-paste",
@@ -1013,7 +1013,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T16:53:18Z",
         "created_at": "2019-05-01T17:44:02Z",
-        "updated_at": "2026-12-20T17:41:09Z",
+        "updated_at": "2026-12-20T21:02:33Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
         "owner_login": "microsoft",
         "license": "MIT"
@@ -1026,8 +1026,8 @@
         "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
         "description_ko": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
         "language": "Rust",
-        "stars": 136556,
-        "forks": 22547,
+        "stars": 136574,
+        "forks": 22552,
         "topics": [
           "android",
           "anydesk",
@@ -1050,9 +1050,9 @@
           "windows"
         ],
         "category": "윈도우 유틸",
-        "pushed_at": "2026-12-20T16:28:58Z",
+        "pushed_at": "2026-12-20T19:50:54Z",
         "created_at": "2020-09-28T15:36:08Z",
-        "updated_at": "2026-12-20T17:59:44Z",
+        "updated_at": "2026-12-20T20:57:24Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/71636191?v=4",
         "owner_login": "rustdesk",
         "license": "AGPL-3.0"
@@ -1065,8 +1065,8 @@
         "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
         "description_ko": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
         "language": "C#",
-        "stars": 123303,
-        "forks": 16545,
+        "stars": 123306,
+        "forks": 16546,
         "topics": [
           "proxy",
           "shadowsocks",
@@ -1083,7 +1083,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-18T18:45:00Z",
         "created_at": "2019-07-30T03:47:24Z",
-        "updated_at": "2026-12-20T17:58:44Z",
+        "updated_at": "2026-12-20T21:00:27Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/31833384?v=4",
         "owner_login": "2dust",
         "license": "GPL-3.0"
@@ -1096,8 +1096,8 @@
         "description": "Node.js JavaScript runtime ✨🐢🚀✨",
         "description_ko": "Node.js JavaScript runtime ✨🐢🚀✨",
         "language": "JavaScript",
-        "stars": 122639,
-        "forks": 37552,
+        "stars": 122640,
+        "forks": 37553,
         "topics": [
           "javascript",
           "js",
@@ -1112,7 +1112,7 @@
         "category": "윈도우 유틸",
         "pushed_at": "2026-12-20T15:41:49Z",
         "created_at": "2014-11-26T19:57:11Z",
-        "updated_at": "2026-12-20T17:39:59Z",
+        "updated_at": "2026-12-20T21:08:48Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/9950313?v=4",
         "owner_login": "nodejs",
         "license": "NOASSERTION"
@@ -1125,8 +1125,8 @@
         "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
         "description_ko": "The new Windows Terminal and the original Windows console host, all in the same place!",
         "language": "C++",
-        "stars": 105699,
-        "forks": 9777,
+        "stars": 105700,
+        "forks": 9778,
         "topics": [
           "cmd",
           "command-line",
@@ -1141,9 +1141,9 @@
           "wsl"
         ],
         "category": "윈도우 유틸",
-        "pushed_at": "2026-12-19T03:04:29Z",
+        "pushed_at": "2026-12-20T18:15:12Z",
         "created_at": "2017-08-11T18:38:22Z",
-        "updated_at": "2026-12-20T15:39:10Z",
+        "updated_at": "2026-12-20T20:34:15Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
         "owner_login": "microsoft",
         "license": "MIT"
@@ -1181,7 +1181,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-10-20T10:19:31Z",
         "created_at": "2023-03-10T18:27:54Z",
-        "updated_at": "2026-12-20T14:31:04Z",
+        "updated_at": "2026-12-20T20:44:15Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/153288546?v=4",
         "owner_login": "ChatGPTNextWeb",
         "license": "MIT"
@@ -1196,8 +1196,8 @@
         "description": "Python tool for converting files and office documents to Markdown.",
         "description_ko": "Python tool for converting files and office documents to Markdown.",
         "language": "Python",
-        "stars": 203099,
-        "forks": 15599,
+        "stars": 203122,
+        "forks": 15603,
         "topics": [
           "autogen",
           "autogen-extension",
@@ -1210,7 +1210,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-14T08:12:46Z",
         "created_at": "2024-11-13T19:56:40Z",
-        "updated_at": "2026-12-20T17:59:28Z",
+        "updated_at": "2026-12-20T20:57:33Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
         "owner_login": "microsoft",
         "license": "MIT"
@@ -1223,8 +1223,8 @@
         "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
         "language": "TypeScript",
-        "stars": 198515,
-        "forks": 12846,
+        "stars": 198675,
+        "forks": 12858,
         "topics": [
           "ade",
           "agent-ide",
@@ -1248,9 +1248,9 @@
           "yc-backed"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T17:58:46Z",
+        "pushed_at": "2026-12-20T21:02:11Z",
         "created_at": "2026-03-17T03:28:57Z",
-        "updated_at": "2026-12-20T17:58:47Z",
+        "updated_at": "2026-12-20T21:11:07Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
         "owner_login": "stablyai",
         "license": "MIT"
@@ -1263,8 +1263,8 @@
         "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "description_ko": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
         "language": "Python",
-        "stars": 163401,
-        "forks": 25902,
+        "stars": 163405,
+        "forks": 25904,
         "topics": [
           "agent",
           "agentic-ai",
@@ -1287,9 +1287,9 @@
           "workflow"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T17:21:14Z",
+        "pushed_at": "2026-12-20T19:22:06Z",
         "created_at": "2023-04-12T07:40:24Z",
-        "updated_at": "2026-12-20T17:37:50Z",
+        "updated_at": "2026-12-20T20:55:51Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
         "owner_login": "langgenius",
         "license": "NOASSERTION"
@@ -1302,8 +1302,8 @@
         "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "description_ko": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
         "language": "Rust",
-        "stars": 162751,
-        "forks": 10566,
+        "stars": 162759,
+        "forks": 10568,
         "topics": [
           "ai-tools",
           "claude-code",
@@ -1328,7 +1328,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-20T15:28:33Z",
         "created_at": "2025-08-04T14:16:16Z",
-        "updated_at": "2026-12-20T17:59:45Z",
+        "updated_at": "2026-12-20T21:01:42Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/44939412?v=4",
         "owner_login": "farion1231",
         "license": "MIT"
@@ -1341,13 +1341,13 @@
         "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
         "description_ko": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
         "language": "TypeScript",
-        "stars": 159863,
-        "forks": 24809,
+        "stars": 159880,
+        "forks": 24811,
         "topics": [],
         "category": "AI·LLM",
         "pushed_at": "2026-12-19T22:05:14Z",
         "created_at": "2025-02-22T17:41:21Z",
-        "updated_at": "2026-12-20T17:47:31Z",
+        "updated_at": "2026-12-20T21:11:25Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
         "owner_login": "anthropics",
         "license": null
@@ -1360,8 +1360,8 @@
         "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
         "description_ko": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
         "language": "Python",
-        "stars": 157401,
-        "forks": 10525,
+        "stars": 157402,
+        "forks": 10526,
         "topics": [
           "agents",
           "chatgpt",
@@ -1371,9 +1371,9 @@
           "react-flow"
         ],
         "category": "AI·LLM",
-        "pushed_at": "2026-12-20T00:22:29Z",
+        "pushed_at": "2026-12-20T21:11:14Z",
         "created_at": "2023-02-08T22:28:03Z",
-        "updated_at": "2026-12-20T17:24:23Z",
+        "updated_at": "2026-12-20T20:55:42Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/85702467?v=4",
         "owner_login": "langflow-ai",
         "license": "MIT"
@@ -1386,8 +1386,8 @@
         "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
         "description_ko": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
         "language": null,
-        "stars": 145241,
-        "forks": 34541,
+        "stars": 145243,
+        "forks": 34540,
         "topics": [
           "ai",
           "bolt",
@@ -1413,7 +1413,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-10-12T15:19:01Z",
         "created_at": "2025-03-05T16:38:29Z",
-        "updated_at": "2026-12-20T17:26:56Z",
+        "updated_at": "2026-12-20T20:51:22Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/185671340?v=4",
         "owner_login": "x1xhlol",
         "license": "GPL-3.0"
@@ -1426,8 +1426,8 @@
         "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
         "description_ko": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
         "language": "Go",
-        "stars": 127821,
-        "forks": 7498,
+        "stars": 127845,
+        "forks": 7499,
         "topics": [
           "ai",
           "anthropic",
@@ -1443,7 +1443,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-16T05:14:27Z",
         "created_at": "2026-04-04T10:03:00Z",
-        "updated_at": "2026-12-20T17:52:26Z",
+        "updated_at": "2026-12-20T20:53:56Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/104168679?v=4",
         "owner_login": "JuliusBrussee",
         "license": "Apache-2.0"
@@ -1481,7 +1481,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-10-20T10:19:31Z",
         "created_at": "2023-03-10T18:27:54Z",
-        "updated_at": "2026-12-20T14:31:04Z",
+        "updated_at": "2026-12-20T20:44:15Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/153288546?v=4",
         "owner_login": "ChatGPTNextWeb",
         "license": "MIT"
@@ -1494,7 +1494,7 @@
         "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "description_ko": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
         "language": "Python",
-        "stars": 86645,
+        "stars": 86650,
         "forks": 12318,
         "topics": [
           "agent",
@@ -1519,7 +1519,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-20T14:29:01Z",
         "created_at": "2025-05-07T02:50:19Z",
-        "updated_at": "2026-12-20T16:41:13Z",
+        "updated_at": "2026-12-20T20:26:29Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
         "owner_login": "bytedance",
         "license": "MIT"
@@ -1551,8 +1551,8 @@
         "description": "ALL IN ONE Hacking Tool For Hackers",
         "description_ko": "ALL IN ONE Hacking Tool For Hackers",
         "language": "Python",
-        "stars": 82822,
-        "forks": 9345,
+        "stars": 82826,
+        "forks": 9346,
         "topics": [
           "ai-all-in-one-hackingtool",
           "ai-hacking",
@@ -1575,7 +1575,7 @@
         "category": "AI·LLM",
         "pushed_at": "2026-12-08T14:13:33Z",
         "created_at": "2020-04-11T09:21:31Z",
-        "updated_at": "2026-12-20T17:48:01Z",
+        "updated_at": "2026-12-20T20:34:27Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/25708027?v=4",
         "owner_login": "Z4nzu",
         "license": "MIT"
@@ -1590,13 +1590,13 @@
         "description": "A tiling window manager for macOS based on binary space partitioning",
         "description_ko": "A tiling window manager for macOS based on binary space partitioning",
         "language": "C",
-        "stars": 29920,
+        "stars": 29921,
         "forks": 851,
         "topics": [],
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-03T15:52:07Z",
         "created_at": "2019-05-04T15:00:50Z",
-        "updated_at": "2026-12-20T16:40:38Z",
+        "updated_at": "2026-12-20T20:41:14Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/6175959?v=4",
         "owner_login": "asmvik",
         "license": "MIT"
@@ -1609,7 +1609,7 @@
         "description": "AeroSpace is an i3-like tiling window manager for macOS",
         "description_ko": "AeroSpace is an i3-like tiling window manager for macOS",
         "language": "Swift",
-        "stars": 24169,
+        "stars": 24170,
         "forks": 888,
         "topics": [
           "apple",
@@ -1625,7 +1625,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-16T13:01:36Z",
         "created_at": "2023-05-21T20:20:17Z",
-        "updated_at": "2026-12-20T16:39:37Z",
+        "updated_at": "2026-12-20T20:24:11Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/20517828?v=4",
         "owner_login": "nikitabobko",
         "license": "MIT"
@@ -1638,8 +1638,8 @@
         "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
         "description_ko": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
         "language": "C#",
-        "stars": 20544,
-        "forks": 1461,
+        "stars": 20545,
+        "forks": 1462,
         "topics": [
           "csharp",
           "desktop",
@@ -1665,7 +1665,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-02T10:32:33Z",
         "created_at": "2019-08-08T05:57:26Z",
-        "updated_at": "2026-12-20T15:51:59Z",
+        "updated_at": "2026-12-20T19:02:54Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/336160753?v=4",
         "owner_login": "lively-community",
         "license": "GPL-3.0"
@@ -1729,7 +1729,7 @@
         "description": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
         "description_ko": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
         "language": "Rust",
-        "stars": 13146,
+        "stars": 13145,
         "forks": 501,
         "topics": [
           "i3wm",
@@ -1742,7 +1742,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-06-20T06:02:04Z",
         "created_at": "2020-06-28T10:28:26Z",
-        "updated_at": "2026-12-20T12:05:11Z",
+        "updated_at": "2026-12-20T20:26:26Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/67482629?v=4",
         "owner_login": "glzr-io",
         "license": "GPL-3.0"
@@ -1755,8 +1755,8 @@
         "description": "The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.",
         "description_ko": "The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.",
         "language": "Rust",
-        "stars": 10671,
-        "forks": 301,
+        "stars": 10673,
+        "forks": 302,
         "topics": [
           "api-hooking",
           "customization",
@@ -1782,7 +1782,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-03T16:12:38Z",
         "created_at": "2022-01-15T11:51:37Z",
-        "updated_at": "2026-12-20T16:38:26Z",
+        "updated_at": "2026-12-20T20:54:21Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/95488203?v=4",
         "owner_login": "ramensoftware",
         "license": "GPL-3.0"
@@ -1795,7 +1795,7 @@
         "description": "A tiling window manager for X11",
         "description_ko": "A tiling window manager for X11",
         "language": "C",
-        "stars": 10652,
+        "stars": 10654,
         "forks": 843,
         "topics": [
           "bsd",
@@ -1809,7 +1809,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-11-01T09:36:16Z",
         "created_at": "2015-02-04T09:23:51Z",
-        "updated_at": "2026-12-20T12:39:33Z",
+        "updated_at": "2026-12-20T19:39:49Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/7904352?v=4",
         "owner_login": "i3",
         "license": "BSD-3-Clause"
@@ -1822,7 +1822,7 @@
         "description": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
         "description_ko": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
         "language": "JavaScript",
-        "stars": 10320,
+        "stars": 10322,
         "forks": 148,
         "topics": [
           "deepseek-harness",
@@ -1838,7 +1838,7 @@
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-20T12:38:58Z",
         "created_at": "2026-08-16T16:04:08Z",
-        "updated_at": "2026-12-20T17:38:42Z",
+        "updated_at": "2026-12-20T19:16:40Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/182482545?v=4",
         "owner_login": "elysia395",
         "license": "MIT"
@@ -1851,15 +1851,15 @@
         "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "description_ko": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
         "language": "C++",
-        "stars": 8023,
-        "forks": 658,
+        "stars": 8033,
+        "forks": 659,
         "topics": [
           "krispy-tools"
         ],
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-14T19:58:32Z",
         "created_at": "2026-11-16T19:28:29Z",
-        "updated_at": "2026-12-20T17:21:14Z",
+        "updated_at": "2026-12-20T21:02:46Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
         "owner_login": "krisgfx9",
         "license": "GPL-3.0"
@@ -1872,13 +1872,13 @@
         "description": "Desktop customization tool for Windows",
         "description_ko": "Desktop customization tool for Windows",
         "language": "C++",
-        "stars": 6250,
+        "stars": 6251,
         "forks": 653,
         "topics": [],
         "category": "데스크톱 꾸미기",
         "pushed_at": "2026-12-20T09:55:17Z",
         "created_at": "2012-03-31T18:17:34Z",
-        "updated_at": "2026-12-20T13:46:31Z",
+        "updated_at": "2026-12-20T19:27:38Z",
         "owner_avatar": "https://avatars.githubusercontent.com/u/1533020?v=4",
         "owner_login": "rainmeter",
         "license": "GPL-2.0"
@@ -1913,7 +1913,7 @@
       "description": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "description_ko": "The definitive list that answers \"I want to do X in Python, which tool should I use?\"",
       "language": "Python",
-      "stars": 341285,
+      "stars": 341309,
       "forks": 29262,
       "topics": [
         "awesome",
@@ -1926,7 +1926,7 @@
       "category": "기타",
       "pushed_at": "2026-12-19T14:27:41Z",
       "created_at": "2014-06-27T21:00:06Z",
-      "updated_at": "2026-12-20T17:58:06Z",
+      "updated_at": "2026-12-20T21:04:01Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/652070?v=4",
       "owner_login": "vinta",
       "license": "NOASSERTION"
@@ -1939,8 +1939,8 @@
       "description": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "description_ko": "A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.",
       "language": null,
-      "stars": 267468,
-      "forks": 15160,
+      "stars": 267505,
+      "forks": 15161,
       "topics": [
         "awesome",
         "awesome-list",
@@ -1965,7 +1965,7 @@
       "category": "파일 관리",
       "pushed_at": "2024-11-19T14:00:38Z",
       "created_at": "2018-06-23T10:43:14Z",
-      "updated_at": "2026-12-20T17:58:14Z",
+      "updated_at": "2026-12-20T21:10:35Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/31127917?v=4",
       "owner_login": "trimstray",
       "license": "MIT"
@@ -1978,8 +1978,8 @@
       "description": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
       "description_ko": "Open-source Windows and Office activator featuring HWID, Ohook, TSforge, and Online KMS activation methods, along with advanced troubleshooting.",
       "language": "Batchfile",
-      "stars": 204015,
-      "forks": 19115,
+      "stars": 204029,
+      "forks": 19116,
       "topics": [
         "activator",
         "hwid",
@@ -2001,7 +2001,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-11-11T14:30:12Z",
       "created_at": "2020-01-12T23:03:34Z",
-      "updated_at": "2026-12-20T17:58:21Z",
+      "updated_at": "2026-12-20T20:55:08Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/59795046?v=4",
       "owner_login": "massgravel",
       "license": "GPL-3.0"
@@ -2014,8 +2014,8 @@
       "description": "Python tool for converting files and office documents to Markdown.",
       "description_ko": "Python tool for converting files and office documents to Markdown.",
       "language": "Python",
-      "stars": 203099,
-      "forks": 15599,
+      "stars": 203122,
+      "forks": 15603,
       "topics": [
         "autogen",
         "autogen-extension",
@@ -2028,7 +2028,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-14T08:12:46Z",
       "created_at": "2024-11-13T19:56:40Z",
-      "updated_at": "2026-12-20T17:59:28Z",
+      "updated_at": "2026-12-20T20:57:33Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "owner_login": "microsoft",
       "license": "MIT"
@@ -2041,8 +2041,8 @@
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "description_ko": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": 198515,
-      "forks": 12846,
+      "stars": 198675,
+      "forks": 12858,
       "topics": [
         "ade",
         "agent-ide",
@@ -2066,9 +2066,9 @@
         "yc-backed"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:58:46Z",
+      "pushed_at": "2026-12-20T21:02:11Z",
       "created_at": "2026-03-17T03:28:57Z",
-      "updated_at": "2026-12-20T17:58:47Z",
+      "updated_at": "2026-12-20T21:11:07Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127256420?v=4",
       "owner_login": "stablyai",
       "license": "MIT"
@@ -2082,7 +2082,7 @@
       "description_ko": "Flutter makes it easy and fast to build beautiful apps for mobile and beyond",
       "language": "Dart",
       "stars": 181738,
-      "forks": 31526,
+      "forks": 31528,
       "topics": [
         "android",
         "app-framework",
@@ -2107,7 +2107,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T12:19:12Z",
       "created_at": "2015-03-06T22:54:58Z",
-      "updated_at": "2026-12-20T13:53:40Z",
+      "updated_at": "2026-12-20T18:39:40Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14101776?v=4",
       "owner_login": "flutter",
       "license": "BSD-3-Clause"
@@ -2120,8 +2120,8 @@
       "description": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "description_ko": "A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience",
       "language": "Rust",
-      "stars": 166187,
-      "forks": 11888,
+      "stars": 166198,
+      "forks": 11887,
       "topics": [
         "clash",
         "clash-meta",
@@ -2135,7 +2135,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T05:01:01Z",
       "created_at": "2023-11-21T18:24:03Z",
-      "updated_at": "2026-12-20T17:39:18Z",
+      "updated_at": "2026-12-20T21:00:16Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/152534467?v=4",
       "owner_login": "clash-verge-rev",
       "license": "GPL-3.0"
@@ -2148,8 +2148,8 @@
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "description_ko": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
       "language": "Python",
-      "stars": 163401,
-      "forks": 25902,
+      "stars": 163405,
+      "forks": 25904,
       "topics": [
         "agent",
         "agentic-ai",
@@ -2172,9 +2172,9 @@
         "workflow"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:21:14Z",
+      "pushed_at": "2026-12-20T19:22:06Z",
       "created_at": "2023-04-12T07:40:24Z",
-      "updated_at": "2026-12-20T17:37:50Z",
+      "updated_at": "2026-12-20T20:55:51Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/127165244?v=4",
       "owner_login": "langgenius",
       "license": "NOASSERTION"
@@ -2187,7 +2187,7 @@
       "description": "Master the command line, in one page",
       "description_ko": "Master the command line, in one page",
       "language": null,
-      "stars": 162961,
+      "stars": 162960,
       "forks": 14844,
       "topics": [
         "bash",
@@ -2200,7 +2200,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2024-06-25T18:13:44Z",
       "created_at": "2015-05-20T15:11:03Z",
-      "updated_at": "2026-12-20T17:11:39Z",
+      "updated_at": "2026-12-20T18:55:00Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/2058167?v=4",
       "owner_login": "jlevy",
       "license": null
@@ -2213,8 +2213,8 @@
       "description": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "description_ko": "A cross-platform desktop All-in-One assistant for Claude Code, Codex, OpenCode,DeepSeek Harness and more. Only official website: ccswitch.io",
       "language": "Rust",
-      "stars": 162751,
-      "forks": 10566,
+      "stars": 162759,
+      "forks": 10568,
       "topics": [
         "ai-tools",
         "claude-code",
@@ -2239,7 +2239,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T15:28:33Z",
       "created_at": "2025-08-04T14:16:16Z",
-      "updated_at": "2026-12-20T17:59:45Z",
+      "updated_at": "2026-12-20T21:01:42Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/44939412?v=4",
       "owner_login": "farion1231",
       "license": "MIT"
@@ -2252,13 +2252,13 @@
       "description": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "description_ko": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands.",
       "language": "TypeScript",
-      "stars": 159863,
-      "forks": 24809,
+      "stars": 159880,
+      "forks": 24811,
       "topics": [],
       "category": "AI·LLM",
       "pushed_at": "2026-12-19T22:05:14Z",
       "created_at": "2025-02-22T17:41:21Z",
-      "updated_at": "2026-12-20T17:47:31Z",
+      "updated_at": "2026-12-20T21:11:25Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/76263028?v=4",
       "owner_login": "anthropics",
       "license": null
@@ -2271,8 +2271,8 @@
       "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "description_ko": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
       "language": "Python",
-      "stars": 157401,
-      "forks": 10525,
+      "stars": 157402,
+      "forks": 10526,
       "topics": [
         "agents",
         "chatgpt",
@@ -2282,9 +2282,9 @@
         "react-flow"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T00:22:29Z",
+      "pushed_at": "2026-12-20T21:11:14Z",
       "created_at": "2023-02-08T22:28:03Z",
-      "updated_at": "2026-12-20T17:24:23Z",
+      "updated_at": "2026-12-20T20:55:42Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/85702467?v=4",
       "owner_login": "langflow-ai",
       "license": "MIT"
@@ -2297,8 +2297,8 @@
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "description_ko": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
       "language": null,
-      "stars": 145241,
-      "forks": 34541,
+      "stars": 145243,
+      "forks": 34540,
       "topics": [
         "ai",
         "bolt",
@@ -2324,7 +2324,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-10-12T15:19:01Z",
       "created_at": "2025-03-05T16:38:29Z",
-      "updated_at": "2026-12-20T17:26:56Z",
+      "updated_at": "2026-12-20T20:51:22Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/185671340?v=4",
       "owner_login": "x1xhlol",
       "license": "GPL-3.0"
@@ -2337,7 +2337,7 @@
       "description": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "description_ko": "Microsoft PowerToys is a collection of utilities that supercharge productivity and customization on Windows",
       "language": "C",
-      "stars": 142606,
+      "stars": 142612,
       "forks": 8781,
       "topics": [
         "advanced-paste",
@@ -2356,7 +2356,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T16:53:18Z",
       "created_at": "2019-05-01T17:44:02Z",
-      "updated_at": "2026-12-20T17:41:09Z",
+      "updated_at": "2026-12-20T21:02:33Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "owner_login": "microsoft",
       "license": "MIT"
@@ -2369,8 +2369,8 @@
       "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "description_ko": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
       "language": "Rust",
-      "stars": 136556,
-      "forks": 22547,
+      "stars": 136574,
+      "forks": 22552,
       "topics": [
         "android",
         "anydesk",
@@ -2393,9 +2393,9 @@
         "windows"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T16:28:58Z",
+      "pushed_at": "2026-12-20T19:50:54Z",
       "created_at": "2020-09-28T15:36:08Z",
-      "updated_at": "2026-12-20T17:59:44Z",
+      "updated_at": "2026-12-20T20:57:24Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/71636191?v=4",
       "owner_login": "rustdesk",
       "license": "AGPL-3.0"
@@ -2408,8 +2408,8 @@
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "description_ko": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stars": 127821,
-      "forks": 7498,
+      "stars": 127845,
+      "forks": 7499,
       "topics": [
         "ai",
         "anthropic",
@@ -2425,7 +2425,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-16T05:14:27Z",
       "created_at": "2026-04-04T10:03:00Z",
-      "updated_at": "2026-12-20T17:52:26Z",
+      "updated_at": "2026-12-20T20:53:56Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/104168679?v=4",
       "owner_login": "JuliusBrussee",
       "license": "Apache-2.0"
@@ -2438,8 +2438,8 @@
       "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "description_ko": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
       "language": "C++",
-      "stars": 124432,
-      "forks": 17993,
+      "stars": 124435,
+      "forks": 17994,
       "topics": [
         "c-plus-plus",
         "chrome",
@@ -2454,7 +2454,7 @@
       "category": "자동화",
       "pushed_at": "2026-12-20T13:29:50Z",
       "created_at": "2013-04-12T01:47:36Z",
-      "updated_at": "2026-12-20T17:52:33Z",
+      "updated_at": "2026-12-20T20:44:01Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/13409222?v=4",
       "owner_login": "electron",
       "license": "MIT"
@@ -2467,8 +2467,8 @@
       "description": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
       "description_ko": "A GUI client for Windows, Linux and macOS, support Xray and sing-box and others",
       "language": "C#",
-      "stars": 123303,
-      "forks": 16545,
+      "stars": 123306,
+      "forks": 16546,
       "topics": [
         "proxy",
         "shadowsocks",
@@ -2485,7 +2485,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-18T18:45:00Z",
       "created_at": "2019-07-30T03:47:24Z",
-      "updated_at": "2026-12-20T17:58:44Z",
+      "updated_at": "2026-12-20T21:00:27Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/31833384?v=4",
       "owner_login": "2dust",
       "license": "GPL-3.0"
@@ -2498,8 +2498,8 @@
       "description": "Node.js JavaScript runtime ✨🐢🚀✨",
       "description_ko": "Node.js JavaScript runtime ✨🐢🚀✨",
       "language": "JavaScript",
-      "stars": 122639,
-      "forks": 37552,
+      "stars": 122640,
+      "forks": 37553,
       "topics": [
         "javascript",
         "js",
@@ -2514,7 +2514,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T15:41:49Z",
       "created_at": "2014-11-26T19:57:11Z",
-      "updated_at": "2026-12-20T17:39:59Z",
+      "updated_at": "2026-12-20T21:08:48Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9950313?v=4",
       "owner_login": "nodejs",
       "license": "NOASSERTION"
@@ -2527,7 +2527,7 @@
       "description": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "description_ko": "Build smaller, faster, and more secure desktop and mobile applications with a web frontend.",
       "language": "Rust",
-      "stars": 113907,
+      "stars": 113909,
       "forks": 4316,
       "topics": [
         "app-framework",
@@ -2543,7 +2543,7 @@
       "category": "기타",
       "pushed_at": "2026-12-20T15:44:11Z",
       "created_at": "2019-07-13T09:09:37Z",
-      "updated_at": "2026-12-20T17:41:58Z",
+      "updated_at": "2026-12-20T19:50:24Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/54536011?v=4",
       "owner_login": "tauri-apps",
       "license": "Apache-2.0"
@@ -2556,8 +2556,8 @@
       "description": "The new Windows Terminal and the original Windows console host, all in the same place!",
       "description_ko": "The new Windows Terminal and the original Windows console host, all in the same place!",
       "language": "C++",
-      "stars": 105699,
-      "forks": 9777,
+      "stars": 105700,
+      "forks": 9778,
       "topics": [
         "cmd",
         "command-line",
@@ -2572,9 +2572,9 @@
         "wsl"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-19T03:04:29Z",
+      "pushed_at": "2026-12-20T18:15:12Z",
       "created_at": "2017-08-11T18:38:22Z",
-      "updated_at": "2026-12-20T15:39:10Z",
+      "updated_at": "2026-12-20T20:34:15Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "owner_login": "microsoft",
       "license": "MIT"
@@ -2587,7 +2587,7 @@
       "description": "A fancy self-hosted monitoring tool",
       "description_ko": "A fancy self-hosted monitoring tool",
       "language": "JavaScript",
-      "stars": 95754,
+      "stars": 95757,
       "forks": 8997,
       "topics": [
         "docker",
@@ -2606,7 +2606,7 @@
       "category": "시스템·모니터링",
       "pushed_at": "2026-12-20T00:04:39Z",
       "created_at": "2021-07-03T01:02:42Z",
-      "updated_at": "2026-12-20T17:38:06Z",
+      "updated_at": "2026-12-20T20:58:58Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1336778?v=4",
       "owner_login": "louislam",
       "license": "MIT"
@@ -2683,7 +2683,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-10-20T10:19:31Z",
       "created_at": "2023-03-10T18:27:54Z",
-      "updated_at": "2026-12-20T14:31:04Z",
+      "updated_at": "2026-12-20T20:44:15Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/153288546?v=4",
       "owner_login": "ChatGPTNextWeb",
       "license": "MIT"
@@ -2696,7 +2696,7 @@
       "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "description_ko": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
       "language": "Python",
-      "stars": 86645,
+      "stars": 86650,
       "forks": 12318,
       "topics": [
         "agent",
@@ -2721,7 +2721,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T14:29:01Z",
       "created_at": "2025-05-07T02:50:19Z",
-      "updated_at": "2026-12-20T16:41:13Z",
+      "updated_at": "2026-12-20T20:26:29Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/4158466?v=4",
       "owner_login": "bytedance",
       "license": "MIT"
@@ -2753,7 +2753,7 @@
       "description": "Next generation frontend tooling. It's fast!",
       "description_ko": "Next generation frontend tooling. It's fast!",
       "language": "TypeScript",
-      "stars": 84582,
+      "stars": 84583,
       "forks": 9379,
       "topics": [
         "build-tool",
@@ -2765,7 +2765,7 @@
       "category": "자동화",
       "pushed_at": "2026-12-18T05:16:17Z",
       "created_at": "2020-04-21T05:03:57Z",
-      "updated_at": "2026-12-20T17:43:43Z",
+      "updated_at": "2026-12-20T19:55:47Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/65625612?v=4",
       "owner_login": "vitejs",
       "license": "MIT"
@@ -2778,8 +2778,8 @@
       "description": "ALL IN ONE Hacking Tool For Hackers",
       "description_ko": "ALL IN ONE Hacking Tool For Hackers",
       "language": "Python",
-      "stars": 82822,
-      "forks": 9345,
+      "stars": 82826,
+      "forks": 9346,
       "topics": [
         "ai-all-in-one-hackingtool",
         "ai-hacking",
@@ -2802,7 +2802,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-08T14:13:33Z",
       "created_at": "2020-04-11T09:21:31Z",
-      "updated_at": "2026-12-20T17:48:01Z",
+      "updated_at": "2026-12-20T20:34:27Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/25708027?v=4",
       "owner_login": "Z4nzu",
       "license": "MIT"
@@ -2815,7 +2815,7 @@
       "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "description_ko": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.",
       "language": "Python",
-      "stars": 82379,
+      "stars": 82382,
       "forks": 6543,
       "topics": [
         "agent",
@@ -2842,7 +2842,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T05:28:43Z",
       "created_at": "2026-01-07T19:58:51Z",
-      "updated_at": "2026-12-20T17:54:39Z",
+      "updated_at": "2026-12-20T20:32:01Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/294291659?v=4",
       "owner_login": "headroomlabs-ai",
       "license": "Apache-2.0"
@@ -2855,8 +2855,8 @@
       "description": "A new bootable USB solution.",
       "description_ko": "A new bootable USB solution.",
       "language": "C",
-      "stars": 82161,
-      "forks": 5153,
+      "stars": 82163,
+      "forks": 5151,
       "topics": [
         "arm64",
         "auto-install",
@@ -2880,7 +2880,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-07T10:07:55Z",
       "created_at": "2020-03-10T15:19:19Z",
-      "updated_at": "2026-12-20T17:21:40Z",
+      "updated_at": "2026-12-20T21:01:50Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/59477474?v=4",
       "owner_login": "ventoy",
       "license": "GPL-3.0"
@@ -2893,8 +2893,8 @@
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "description_ko": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "language": "Python",
-      "stars": 81964,
-      "forks": 10439,
+      "stars": 81973,
+      "forks": 10443,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2917,7 +2917,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-09-18T07:16:11Z",
       "created_at": "2025-10-17T07:15:01Z",
-      "updated_at": "2026-12-20T17:44:31Z",
+      "updated_at": "2026-12-20T21:05:59Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/128464815?v=4",
       "owner_login": "ComposioHQ",
       "license": null
@@ -2930,8 +2930,8 @@
       "description": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "description_ko": "Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.",
       "language": "Python",
-      "stars": 81322,
-      "forks": 9531,
+      "stars": 81341,
+      "forks": 9535,
       "topics": [
         "agents",
         "ai-hacking",
@@ -2957,7 +2957,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-19T22:39:50Z",
       "created_at": "2025-08-05T21:28:30Z",
-      "updated_at": "2026-12-20T17:58:42Z",
+      "updated_at": "2026-12-20T20:58:41Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/187630752?v=4",
       "owner_login": "usestrix",
       "license": "Apache-2.0"
@@ -2970,7 +2970,7 @@
       "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "description_ko": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
       "language": "TypeScript",
-      "stars": 81182,
+      "stars": 81183,
       "forks": 6328,
       "topics": [
         "api",
@@ -2995,7 +2995,7 @@
       "category": "시스템·모니터링",
       "pushed_at": "2026-12-14T13:53:22Z",
       "created_at": "2019-08-21T13:15:24Z",
-      "updated_at": "2026-12-20T17:29:41Z",
+      "updated_at": "2026-12-20T18:20:57Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/56705483?v=4",
       "owner_login": "hoppscotch",
       "license": "MIT"
@@ -3008,13 +3008,13 @@
       "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "description_ko": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
       "language": "TypeScript",
-      "stars": 80531,
+      "stars": 80545,
       "forks": 5377,
       "topics": [],
       "category": "AI·LLM",
       "pushed_at": "2026-12-13T02:27:45Z",
       "created_at": "2026-01-18T21:45:37Z",
-      "updated_at": "2026-12-20T17:58:24Z",
+      "updated_at": "2026-12-20T20:39:39Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/18431132?v=4",
       "owner_login": "colbymchenry",
       "license": "MIT"
@@ -3027,7 +3027,7 @@
       "description": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "description_ko": "🐹 Open-source Mac and PC cleaner. Keep your machine clean, light, and running like new. Fast CLI, plus native Mac and Windows apps.",
       "language": "Shell",
-      "stars": 78568,
+      "stars": 78581,
       "forks": 2883,
       "topics": [
         "analyzer",
@@ -3052,9 +3052,9 @@
         "windows"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T16:03:16Z",
+      "pushed_at": "2026-12-20T21:02:28Z",
       "created_at": "2025-09-23T06:38:40Z",
-      "updated_at": "2026-12-20T17:50:48Z",
+      "updated_at": "2026-12-20T20:37:32Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/8736212?v=4",
       "owner_login": "tw93",
       "license": "GPL-3.0"
@@ -3067,13 +3067,13 @@
       "description": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "description_ko": "Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates",
       "language": "PowerShell",
-      "stars": 68367,
-      "forks": 3985,
+      "stars": 68379,
+      "forks": 3986,
       "topics": [],
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-18T20:16:15Z",
       "created_at": "2022-04-28T02:25:19Z",
-      "updated_at": "2026-12-20T17:51:26Z",
+      "updated_at": "2026-12-20T19:59:18Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7896101?v=4",
       "owner_login": "ChrisTitusTech",
       "license": "MIT"
@@ -3086,13 +3086,13 @@
       "description": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
       "description_ko": "Curated list of design and UI resources from stock photos, web templates, CSS frameworks, UI libraries, tools and much more",
       "language": null,
-      "stars": 67626,
+      "stars": 67625,
       "forks": 12301,
       "topics": [],
       "category": "기타",
       "pushed_at": "2026-11-26T10:54:48Z",
       "created_at": "2020-05-06T14:40:35Z",
-      "updated_at": "2026-12-20T13:51:07Z",
+      "updated_at": "2026-12-20T20:44:40Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/5550850?v=4",
       "owner_login": "bradtraversy",
       "license": "MIT"
@@ -3105,13 +3105,13 @@
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "description_ko": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": 66755,
-      "forks": 7453,
+      "stars": 66823,
+      "forks": 7462,
       "topics": [],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T15:06:02Z",
+      "pushed_at": "2026-12-20T21:03:18Z",
       "created_at": "2026-09-24T16:40:20Z",
-      "updated_at": "2026-12-20T17:57:24Z",
+      "updated_at": "2026-12-20T21:07:19Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/86886444?v=4",
       "owner_login": "Niko1221",
       "license": "MIT"
@@ -3124,7 +3124,7 @@
       "description": "A cross-platform, OpenGL terminal emulator.",
       "description_ko": "A cross-platform, OpenGL terminal emulator.",
       "language": "Rust",
-      "stars": 66551,
+      "stars": 66554,
       "forks": 3743,
       "topics": [
         "bsd",
@@ -3141,7 +3141,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-10T19:02:47Z",
       "created_at": "2016-02-18T05:02:30Z",
-      "updated_at": "2026-12-20T17:54:42Z",
+      "updated_at": "2026-12-20T19:41:39Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/29714349?v=4",
       "owner_login": "alacritty",
       "license": "Apache-2.0"
@@ -3154,7 +3154,7 @@
       "description": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "description_ko": "A simple, lightweight PowerShell script that allows you to remove pre-installed apps, disable telemetry, as well as perform various other changes to declutter and customize your Windows experience. Win11Debloat works for both Windows 10 and Windows 11.",
       "language": "PowerShell",
-      "stars": 66327,
+      "stars": 66341,
       "forks": 2978,
       "topics": [
         "automated",
@@ -3179,9 +3179,9 @@
         "windows11"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T01:23:45Z",
+      "pushed_at": "2026-12-20T20:53:45Z",
       "created_at": "2020-10-27T22:26:59Z",
-      "updated_at": "2026-12-20T17:49:32Z",
+      "updated_at": "2026-12-20T21:08:37Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9938813?v=4",
       "owner_login": "Raphire",
       "license": "MIT"
@@ -3194,8 +3194,8 @@
       "description": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
       "description_ko": "📝A simple and elegant markdown editor, available for Linux, macOS and Windows.",
       "language": "TypeScript",
-      "stars": 65135,
-      "forks": 4837,
+      "stars": 65136,
+      "forks": 4839,
       "topics": [
         "editor",
         "electron",
@@ -3213,7 +3213,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-16T03:27:17Z",
       "created_at": "2017-11-12T16:05:25Z",
-      "updated_at": "2026-12-20T17:51:40Z",
+      "updated_at": "2026-12-20T20:34:52Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/36623013?v=4",
       "owner_login": "marktext",
       "license": "MIT"
@@ -3226,7 +3226,7 @@
       "description": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
       "description_ko": "Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux.",
       "language": "Rust",
-      "stars": 64615,
+      "stars": 64614,
       "forks": 13169,
       "topics": [
         "chatgpt",
@@ -3251,7 +3251,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T00:06:36Z",
       "created_at": "2022-10-14T09:32:57Z",
-      "updated_at": "2026-12-20T15:04:29Z",
+      "updated_at": "2026-12-20T20:48:35Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/8736212?v=4",
       "owner_login": "tw93",
       "license": "GPL-3.0"
@@ -3264,8 +3264,8 @@
       "description": "Official electron build of draw.io",
       "description_ko": "Official electron build of draw.io",
       "language": "JavaScript",
-      "stars": 64533,
-      "forks": 5822,
+      "stars": 64535,
+      "forks": 5821,
       "topics": [
         "diagram-editor",
         "electron-app",
@@ -3273,9 +3273,9 @@
         "javascript-applications"
       ],
       "category": "자동화",
-      "pushed_at": "2026-12-15T08:24:32Z",
+      "pushed_at": "2026-12-20T20:02:07Z",
       "created_at": "2017-05-25T20:58:42Z",
-      "updated_at": "2026-12-20T17:20:01Z",
+      "updated_at": "2026-12-20T18:47:06Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1769238?v=4",
       "owner_login": "jgraph",
       "license": "GPL-3.0"
@@ -3288,8 +3288,8 @@
       "description": "Collaborative cheatsheets for console commands 📚.",
       "description_ko": "Collaborative cheatsheets for console commands 📚.",
       "language": "Markdown",
-      "stars": 64456,
-      "forks": 5667,
+      "stars": 64455,
+      "forks": 5666,
       "topics": [
         "android",
         "bsd",
@@ -3315,7 +3315,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T17:38:49Z",
       "created_at": "2013-12-08T07:34:43Z",
-      "updated_at": "2026-12-20T17:18:00Z",
+      "updated_at": "2026-12-20T20:26:27Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7366472?v=4",
       "owner_login": "tldr-pages",
       "license": "NOASSERTION"
@@ -3329,7 +3329,7 @@
       "description_ko": "Tool for automatic PS5 executables porting to Linux and Windows",
       "language": "C++",
       "stars": 63982,
-      "forks": 6215,
+      "forks": 6214,
       "topics": [
         "anyps5",
         "dynamic-library",
@@ -3340,9 +3340,9 @@
         "vulkan"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:08:26Z",
+      "pushed_at": "2026-12-20T20:16:24Z",
       "created_at": "2026-08-03T21:30:25Z",
-      "updated_at": "2026-12-20T17:50:01Z",
+      "updated_at": "2026-12-20T19:49:39Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/184076081?v=4",
       "owner_login": "boykopovar",
       "license": "GPL-2.0"
@@ -3355,8 +3355,8 @@
       "description": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
       "description_ko": "An awesome list that curates the best Flutter libraries, tools, tutorials, articles and more.",
       "language": "Dart",
-      "stars": 62278,
-      "forks": 6959,
+      "stars": 62280,
+      "forks": 6961,
       "topics": [
         "android",
         "awesome",
@@ -3380,7 +3380,7 @@
       "category": "기타",
       "pushed_at": "2026-09-03T04:34:54Z",
       "created_at": "2017-05-07T11:45:27Z",
-      "updated_at": "2026-12-20T17:02:13Z",
+      "updated_at": "2026-12-20T19:05:21Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1295961?v=4",
       "owner_login": "Solido",
       "license": null
@@ -3404,7 +3404,7 @@
       "category": "자동화",
       "pushed_at": "2026-12-12T06:35:41Z",
       "created_at": "2019-08-14T14:31:08Z",
-      "updated_at": "2026-12-20T17:21:58Z",
+      "updated_at": "2026-12-20T20:06:09Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/20365169?v=4",
       "owner_login": "lyswhut",
       "license": "Apache-2.0"
@@ -3417,8 +3417,8 @@
       "description": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
       "description_ko": "❄️ ChatGPT Desktop Application (Mac, Windows and Linux)",
       "language": "Rust",
-      "stars": 54796,
-      "forks": 6157,
+      "stars": 54798,
+      "forks": 6158,
       "topics": [
         "ai",
         "app",
@@ -3439,7 +3439,7 @@
       "category": "AI·LLM",
       "pushed_at": "2024-08-29T17:58:11Z",
       "created_at": "2022-12-07T09:43:02Z",
-      "updated_at": "2026-12-20T15:41:57Z",
+      "updated_at": "2026-12-20T20:34:02Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/16164244?v=4",
       "owner_login": "lencx",
       "license": null
@@ -3452,7 +3452,7 @@
       "description": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "description_ko": "🎧 Open source music streaming app! Available for both desktop & mobile!",
       "language": "Kotlin",
-      "stars": 51452,
+      "stars": 51454,
       "forks": 2470,
       "topics": [
         "android",
@@ -3472,7 +3472,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T12:48:33Z",
       "created_at": "2021-02-14T03:17:58Z",
-      "updated_at": "2026-12-20T16:53:45Z",
+      "updated_at": "2026-12-20T20:39:04Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/263316120?v=4",
       "owner_login": "team-spotube",
       "license": "AGPL-3.0"
@@ -3485,8 +3485,8 @@
       "description": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "description_ko": "Pool every plan you pay for — Claude, ChatGPT, Copilot, GLM Coding Plan, Kimi Code and more — and use them in any agent: Claude Code, Codex, Claude Desktop… When one runs out, the next takes over.",
       "language": "Go",
-      "stars": 50700,
-      "forks": 4810,
+      "stars": 50711,
+      "forks": 4813,
       "topics": [
         "ai-agents",
         "chatgpt",
@@ -3505,9 +3505,9 @@
         "windows"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:59:26Z",
+      "pushed_at": "2026-12-20T21:08:12Z",
       "created_at": "2026-09-23T16:22:35Z",
-      "updated_at": "2026-12-20T17:45:01Z",
+      "updated_at": "2026-12-20T21:02:18Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1206493?v=4",
       "owner_login": "yetone",
       "license": "MIT"
@@ -3520,8 +3520,8 @@
       "description": "The Node.js version manager for Windows.",
       "description_ko": "The Node.js version manager for Windows.",
       "language": "Inno Setup",
-      "stars": 48353,
-      "forks": 3905,
+      "stars": 48356,
+      "forks": 3906,
       "topics": [
         "install",
         "node",
@@ -3534,7 +3534,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-18T17:47:19Z",
       "created_at": "2014-09-20T16:37:28Z",
-      "updated_at": "2026-12-20T17:32:01Z",
+      "updated_at": "2026-12-20T20:30:10Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/269576176?v=4",
       "owner_login": "nvm-windows",
       "license": "MIT"
@@ -3566,8 +3566,8 @@
       "description": "Welcome to a calmer internet",
       "description_ko": "Welcome to a calmer internet",
       "language": "C++",
-      "stars": 46460,
-      "forks": 2128,
+      "stars": 46462,
+      "forks": 2129,
       "topics": [
         "firefox",
         "firefox-based",
@@ -3575,9 +3575,9 @@
         "zen-browser"
       ],
       "category": "기타",
-      "pushed_at": "2026-12-20T02:42:54Z",
+      "pushed_at": "2026-12-20T20:57:01Z",
       "created_at": "2024-03-28T00:05:55Z",
-      "updated_at": "2026-12-20T15:59:00Z",
+      "updated_at": "2026-12-20T20:27:29Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/165225155?v=4",
       "owner_login": "zen-browser",
       "license": "MPL-2.0"
@@ -3590,7 +3590,7 @@
       "description": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.",
       "description_ko": "A cross-platform, customizable science fiction terminal emulator with advanced monitoring & touchscreen support.",
       "language": "JavaScript",
-      "stars": 45028,
+      "stars": 45027,
       "forks": 3243,
       "topics": [
         "desktop",
@@ -3610,7 +3610,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2021-10-19T22:38:47Z",
       "created_at": "2017-01-28T09:35:02Z",
-      "updated_at": "2026-12-20T15:16:22Z",
+      "updated_at": "2026-12-20T18:35:06Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/24496417?v=4",
       "owner_login": "GitSquared",
       "license": "GPL-3.0"
@@ -3623,7 +3623,7 @@
       "description": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
       "description_ko": "🌐 The Internet Computer! Free, Open-Source, and Self-Hostable.",
       "language": "TypeScript",
-      "stars": 44402,
+      "stars": 44403,
       "forks": 4176,
       "topics": [
         "cloud",
@@ -3650,7 +3650,7 @@
       "category": "시스템·모니터링",
       "pushed_at": "2026-12-20T16:56:23Z",
       "created_at": "2024-03-03T01:44:32Z",
-      "updated_at": "2026-12-20T12:46:36Z",
+      "updated_at": "2026-12-20T18:20:55Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/103972607?v=4",
       "owner_login": "HeyPuter",
       "license": "AGPL-3.0"
@@ -3663,7 +3663,7 @@
       "description": "Comfortably monitor your network traffic 🕵️‍♂️",
       "description_ko": "Comfortably monitor your network traffic 🕵️‍♂️",
       "language": "Rust",
-      "stars": 44097,
+      "stars": 44102,
       "forks": 2019,
       "topics": [
         "app",
@@ -3690,7 +3690,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-19T03:12:06Z",
       "created_at": "2022-07-31T21:55:56Z",
-      "updated_at": "2026-12-20T17:52:27Z",
+      "updated_at": "2026-12-20T20:11:57Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/100347457?v=4",
       "owner_login": "GyulyVGC",
       "license": "Apache-2.0"
@@ -3703,7 +3703,7 @@
       "description": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
       "description_ko": "Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.",
       "language": "TypeScript",
-      "stars": 37639,
+      "stars": 37640,
       "forks": 3827,
       "topics": [
         "ai",
@@ -3726,7 +3726,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T14:26:07Z",
       "created_at": "2025-03-23T15:03:48Z",
-      "updated_at": "2026-12-20T13:21:26Z",
+      "updated_at": "2026-12-20T18:20:34Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/34411969?v=4",
       "owner_login": "DayuanJiang",
       "license": "Apache-2.0"
@@ -3764,13 +3764,13 @@
       "description": "A tiling window manager for macOS based on binary space partitioning",
       "description_ko": "A tiling window manager for macOS based on binary space partitioning",
       "language": "C",
-      "stars": 29920,
+      "stars": 29921,
       "forks": 851,
       "topics": [],
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-03T15:52:07Z",
       "created_at": "2019-05-04T15:00:50Z",
-      "updated_at": "2026-12-20T16:40:38Z",
+      "updated_at": "2026-12-20T20:41:14Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6175959?v=4",
       "owner_login": "asmvik",
       "license": "MIT"
@@ -3783,8 +3783,8 @@
       "description": "Computer use CLI for AI agents",
       "description_ko": "Computer use CLI for AI agents",
       "language": "Rust",
-      "stars": 29338,
-      "forks": 2206,
+      "stars": 29339,
+      "forks": 2207,
       "topics": [
         "accessibility",
         "accessibility-api",
@@ -3800,9 +3800,9 @@
         "rust"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T08:53:35Z",
+      "pushed_at": "2026-12-20T20:23:52Z",
       "created_at": "2026-02-19T18:00:49Z",
-      "updated_at": "2026-12-20T18:00:08Z",
+      "updated_at": "2026-12-20T19:33:59Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/108547162?v=4",
       "owner_login": "vercel-labs",
       "license": "Apache-2.0"
@@ -3815,8 +3815,8 @@
       "description": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
       "description_ko": "A modern ebook manager and reader with sync and backup capacities for Windows, macOS, Linux, Android, iOS and Web",
       "language": "JavaScript",
-      "stars": 29231,
-      "forks": 2187,
+      "stars": 29230,
+      "forks": 2186,
       "topics": [
         "book",
         "cb7",
@@ -3840,7 +3840,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T00:41:38Z",
       "created_at": "2020-03-05T02:18:30Z",
-      "updated_at": "2026-12-20T17:37:21Z",
+      "updated_at": "2026-12-20T18:08:17Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/149913075?v=4",
       "owner_login": "koodo-reader",
       "license": "AGPL-3.0"
@@ -3853,8 +3853,8 @@
       "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "description_ko": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
       "language": "Rust",
-      "stars": 28885,
-      "forks": 960,
+      "stars": 29011,
+      "forks": 966,
       "topics": [
         "gpui",
         "process-manager",
@@ -3867,7 +3867,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T04:18:18Z",
       "created_at": "2026-10-12T12:11:07Z",
-      "updated_at": "2026-12-20T17:58:02Z",
+      "updated_at": "2026-12-20T21:08:36Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/101520596?v=4",
       "owner_login": "Ray-lea",
       "license": "AGPL-3.0"
@@ -3921,7 +3921,7 @@
       "description_ko": "C++ Library Manager for Windows, Linux, and MacOS",
       "language": "CMake",
       "stars": 27676,
-      "forks": 7874,
+      "forks": 7875,
       "topics": [
         "c",
         "cmake",
@@ -3935,7 +3935,7 @@
         "windows"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:42:43Z",
+      "pushed_at": "2026-12-20T19:57:28Z",
       "created_at": "2016-09-15T16:40:50Z",
       "updated_at": "2026-12-20T06:57:58Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
@@ -3950,7 +3950,7 @@
       "description": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
       "description_ko": "WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
       "language": "C++",
-      "stars": 26739,
+      "stars": 26740,
       "forks": 1843,
       "topics": [
         "command-line",
@@ -3961,7 +3961,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-17T18:13:50Z",
       "created_at": "2019-07-16T22:16:49Z",
-      "updated_at": "2026-12-20T16:20:15Z",
+      "updated_at": "2026-12-20T18:55:24Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
       "owner_login": "microsoft",
       "license": "MIT"
@@ -3974,8 +3974,8 @@
       "description": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "description_ko": "misterdownloadmanager: The ultimate open-source, clean-room download manager written from scratch in pure Rust for Windows, Mac, and Linux",
       "language": "Rust",
-      "stars": 26109,
-      "forks": 2139,
+      "stars": 26123,
+      "forks": 2141,
       "topics": [
         "bittorrent-client",
         "debrid",
@@ -3999,9 +3999,9 @@
         "yt-dlp"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:57:16Z",
+      "pushed_at": "2026-12-20T21:07:13Z",
       "created_at": "2026-10-29T01:25:19Z",
-      "updated_at": "2026-12-20T17:53:18Z",
+      "updated_at": "2026-12-20T21:11:21Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1832078?v=4",
       "owner_login": "anefzaoui",
       "license": "GPL-3.0"
@@ -4032,7 +4032,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-11T00:03:16Z",
       "created_at": "2018-12-01T19:55:18Z",
-      "updated_at": "2026-12-20T16:56:23Z",
+      "updated_at": "2026-12-20T19:35:10Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/100136310?v=4",
       "owner_login": "spicetify",
       "license": "LGPL-2.1"
@@ -4045,8 +4045,8 @@
       "description": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "description_ko": "🩵 A free, open-source app store for developers' releases on GitHub, Codeberg & Forgejo — browse, discover, and install apps with one click. Formerly GitHub Store.",
       "language": "Kotlin",
-      "stars": 25872,
-      "forks": 932,
+      "stars": 25891,
+      "forks": 934,
       "topics": [
         "android",
         "app-store",
@@ -4062,7 +4062,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-19T10:05:17Z",
       "created_at": "2025-11-21T13:03:23Z",
-      "updated_at": "2026-12-20T17:51:51Z",
+      "updated_at": "2026-12-20T21:11:05Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/323530639?v=4",
       "owner_login": "komi-store",
       "license": "Apache-2.0"
@@ -4075,7 +4075,7 @@
       "description": "AeroSpace is an i3-like tiling window manager for macOS",
       "description_ko": "AeroSpace is an i3-like tiling window manager for macOS",
       "language": "Swift",
-      "stars": 24169,
+      "stars": 24170,
       "forks": 888,
       "topics": [
         "apple",
@@ -4091,7 +4091,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-16T13:01:36Z",
       "created_at": "2023-05-21T20:20:17Z",
-      "updated_at": "2026-12-20T16:39:37Z",
+      "updated_at": "2026-12-20T20:24:11Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/20517828?v=4",
       "owner_login": "nikitabobko",
       "license": "MIT"
@@ -4104,13 +4104,13 @@
       "description": "WinUI app for building smaller, customized Windows 11 images.",
       "description_ko": "WinUI app for building smaller, customized Windows 11 images.",
       "language": "C#",
-      "stars": 23085,
-      "forks": 1743,
+      "stars": 23087,
+      "forks": 1744,
       "topics": [],
       "category": "윈도우 유틸",
       "pushed_at": "2026-10-30T14:44:29Z",
       "created_at": "2023-02-24T23:42:36Z",
-      "updated_at": "2026-12-20T17:09:08Z",
+      "updated_at": "2026-12-20T20:13:28Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/38796849?v=4",
       "owner_login": "ntdevlabs",
       "license": null
@@ -4123,8 +4123,8 @@
       "description": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
       "description_ko": "Free and open-source software that allows users to set animated desktop wallpapers and screensavers powered by WinUI 3.",
       "language": "C#",
-      "stars": 20544,
-      "forks": 1461,
+      "stars": 20545,
+      "forks": 1462,
       "topics": [
         "csharp",
         "desktop",
@@ -4150,7 +4150,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-02T10:32:33Z",
       "created_at": "2019-08-08T05:57:26Z",
-      "updated_at": "2026-12-20T15:51:59Z",
+      "updated_at": "2026-12-20T19:02:54Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/336160753?v=4",
       "owner_login": "lively-community",
       "license": "GPL-3.0"
@@ -4181,6 +4181,46 @@
       "license": "GPL-2.0"
     },
     {
+      "id": 1449695486,
+      "name": "rustyfiles",
+      "full_name": "gelenmedya/rustyfiles",
+      "html_url": "https://github.com/gelenmedya/rustyfiles",
+      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "description_ko": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
+      "language": "Rust",
+      "stars": 16691,
+      "forks": 987,
+      "topics": [
+        "archive-manager",
+        "desktop-app",
+        "dual-pane",
+        "explorer-alternative",
+        "file-browser",
+        "file-explorer",
+        "file-manager",
+        "fluent-design",
+        "gpu-accelerated",
+        "gpui",
+        "macos",
+        "mica",
+        "productivity",
+        "quick-look",
+        "rust",
+        "rust-gui",
+        "tabs",
+        "windows",
+        "windows-11",
+        "windows-explorer"
+      ],
+      "category": "윈도우 유틸",
+      "pushed_at": "2026-12-20T20:48:12Z",
+      "created_at": "2026-11-07T19:58:59Z",
+      "updated_at": "2026-12-20T21:11:02Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
+      "owner_login": "gelenmedya",
+      "license": "MIT"
+    },
+    {
       "id": 202353432,
       "name": "alt-tab-macos",
       "full_name": "lwouis/alt-tab-macos",
@@ -4207,46 +4247,6 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/106195?v=4",
       "owner_login": "lwouis",
       "license": "GPL-3.0"
-    },
-    {
-      "id": 1449695486,
-      "name": "rustyfiles",
-      "full_name": "gelenmedya/rustyfiles",
-      "html_url": "https://github.com/gelenmedya/rustyfiles",
-      "description": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "description_ko": "A fast file manager for Windows and macOS that never freezes: tabs, dual panes, archives as folders, Quick Look-style previews. A File Explorer and Finder alternative written in Rust.",
-      "language": "Rust",
-      "stars": 16555,
-      "forks": 980,
-      "topics": [
-        "archive-manager",
-        "desktop-app",
-        "dual-pane",
-        "explorer-alternative",
-        "file-browser",
-        "file-explorer",
-        "file-manager",
-        "fluent-design",
-        "gpu-accelerated",
-        "gpui",
-        "macos",
-        "mica",
-        "productivity",
-        "quick-look",
-        "rust",
-        "rust-gui",
-        "tabs",
-        "windows",
-        "windows-11",
-        "windows-explorer"
-      ],
-      "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:36:09Z",
-      "created_at": "2026-11-07T19:58:59Z",
-      "updated_at": "2026-12-20T17:59:45Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/193025872?v=4",
-      "owner_login": "gelenmedya",
-      "license": "MIT"
     },
     {
       "id": 10115880,
@@ -4280,8 +4280,8 @@
       "description": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
       "description_ko": "Plan, run and supervise fleets of agents from task to merged PR. Desktop (macOS, Windows, Linux) + iPhone & Android apps.  Supports Claude Code, Codex & 35+ coding agents.",
       "language": "TypeScript",
-      "stars": 16037,
-      "forks": 2181,
+      "stars": 16042,
+      "forks": 2182,
       "topics": [
         "agent-fleet",
         "agent-ide",
@@ -4305,9 +4305,9 @@
         "skills"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:44:49Z",
+      "pushed_at": "2026-12-20T21:07:22Z",
       "created_at": "2026-02-13T09:52:36Z",
-      "updated_at": "2026-12-20T17:30:57Z",
+      "updated_at": "2026-12-20T21:09:19Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/310302959?v=4",
       "owner_login": "OrchestratorInc",
       "license": "Apache-2.0"
@@ -4320,8 +4320,8 @@
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "description_ko": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15881,
-      "forks": 1558,
+      "stars": 15888,
+      "forks": 1560,
       "topics": [
         "code-editor",
         "cross-platform",
@@ -4340,9 +4340,9 @@
         "terminal"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:57:48Z",
+      "pushed_at": "2026-12-20T20:52:32Z",
       "created_at": "2026-10-21T12:23:14Z",
-      "updated_at": "2026-12-20T17:45:30Z",
+      "updated_at": "2026-12-20T21:08:18Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/24760907?v=4",
       "owner_login": "l0ng-ai",
       "license": "Apache-2.0"
@@ -4355,7 +4355,7 @@
       "description": "Application designed to optimize, customize and enhance your Windows experience.",
       "description_ko": "Application designed to optimize, customize and enhance your Windows experience.",
       "language": "C#",
-      "stars": 15853,
+      "stars": 15858,
       "forks": 738,
       "topics": [
         "autounattend",
@@ -4380,9 +4380,9 @@
         "winui3"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T16:15:17Z",
+      "pushed_at": "2026-12-20T20:15:18Z",
       "created_at": "2025-01-13T13:20:05Z",
-      "updated_at": "2026-12-20T17:03:13Z",
+      "updated_at": "2026-12-20T19:44:15Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/172593213?v=4",
       "owner_login": "memstechtips",
       "license": "NOASSERTION"
@@ -4422,7 +4422,7 @@
       "description": "A fast and easy-to-use status bar",
       "description_ko": "A fast and easy-to-use status bar",
       "language": "C++",
-      "stars": 15398,
+      "stars": 15400,
       "forks": 739,
       "topics": [
         "bar",
@@ -4438,7 +4438,7 @@
       "category": "기타",
       "pushed_at": "2025-09-24T08:29:01Z",
       "created_at": "2016-05-19T14:16:23Z",
-      "updated_at": "2026-12-20T06:50:00Z",
+      "updated_at": "2026-12-20T19:41:08Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/39440079?v=4",
       "owner_login": "polybar",
       "license": "MIT"
@@ -4451,8 +4451,8 @@
       "description": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "description_ko": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
       "language": "TypeScript",
-      "stars": 14955,
-      "forks": 1641,
+      "stars": 14965,
+      "forks": 1642,
       "topics": [
         "ai-agent",
         "ai-coding-agent",
@@ -4476,9 +4476,9 @@
         "web-development"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:25:28Z",
+      "pushed_at": "2026-12-20T19:31:07Z",
       "created_at": "2024-07-09T21:21:56Z",
-      "updated_at": "2026-12-20T18:00:23Z",
+      "updated_at": "2026-12-20T21:03:30Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/189203002?v=4",
       "owner_login": "CodebuffAI",
       "license": "Apache-2.0"
@@ -4491,8 +4491,8 @@
       "description": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "description_ko": "Voice-to-text dictation app with local (Nvidia Parakeet/Whisper) and cloud models (BYOK). Privacy-first and available cross-platform.",
       "language": "JavaScript",
-      "stars": 13819,
-      "forks": 1836,
+      "stars": 13829,
+      "forks": 1837,
       "topics": [
         "ai",
         "anthropic",
@@ -4511,9 +4511,9 @@
         "windows"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:22:55Z",
+      "pushed_at": "2026-12-20T19:53:25Z",
       "created_at": "2025-06-19T00:58:14Z",
-      "updated_at": "2026-12-20T17:54:46Z",
+      "updated_at": "2026-12-20T21:11:51Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/254803777?v=4",
       "owner_login": "OpenWhispr",
       "license": "MIT"
@@ -4526,7 +4526,7 @@
       "description": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "description_ko": "Fastest and only macOS Dictation app with most accurate on-device STT and custom trained AI cleanup model. Windows, iOS, Android, Linux - Beta ready! A local Wispr Flow alternative. Follow https://x.com/fluidvoiceapp for more",
       "language": "Swift",
-      "stars": 13702,
+      "stars": 13703,
       "forks": 1057,
       "topics": [
         "ai",
@@ -4539,7 +4539,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-16T11:29:02Z",
       "created_at": "2025-09-21T17:35:02Z",
-      "updated_at": "2026-12-20T15:59:29Z",
+      "updated_at": "2026-12-20T20:57:58Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/224717674?v=4",
       "owner_login": "altic-dev",
       "license": "GPL-3.0"
@@ -4609,7 +4609,7 @@
       "description": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
       "description_ko": "GlazeWM is a tiling window manager for macOS and Windows inspired by i3wm.",
       "language": "Rust",
-      "stars": 13146,
+      "stars": 13145,
       "forks": 501,
       "topics": [
         "i3wm",
@@ -4622,7 +4622,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-06-20T06:02:04Z",
       "created_at": "2020-06-28T10:28:26Z",
-      "updated_at": "2026-12-20T12:05:11Z",
+      "updated_at": "2026-12-20T20:26:26Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/67482629?v=4",
       "owner_login": "glzr-io",
       "license": "GPL-3.0"
@@ -4674,7 +4674,7 @@
       "description": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
       "description_ko": "Spotify, native and fast. One lightweight Rust app for your whole library, local playback, and Spotify Connect on Linux, macOS, and Windows.",
       "language": "Rust",
-      "stars": 12331,
+      "stars": 12339,
       "forks": 808,
       "topics": [
         "audio",
@@ -4695,9 +4695,9 @@
         "windows"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-18T19:40:12Z",
+      "pushed_at": "2026-12-20T19:05:44Z",
       "created_at": "2026-08-27T12:46:32Z",
-      "updated_at": "2026-12-20T17:51:38Z",
+      "updated_at": "2026-12-20T21:09:13Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/106617?v=4",
       "owner_login": "crmne",
       "license": "MIT"
@@ -4710,7 +4710,7 @@
       "description": "Chocolatey - the package manager for Windows",
       "description_ko": "Chocolatey - the package manager for Windows",
       "language": "C#",
-      "stars": 11582,
+      "stars": 11583,
       "forks": 970,
       "topics": [
         "c-sharp",
@@ -4729,7 +4729,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-19T17:12:20Z",
       "created_at": "2014-12-30T22:12:11Z",
-      "updated_at": "2026-12-20T08:18:44Z",
+      "updated_at": "2026-12-20T18:21:31Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/811025?v=4",
       "owner_login": "chocolatey",
       "license": "NOASSERTION"
@@ -4743,12 +4743,12 @@
       "description_ko": "The Microsoft community Windows Package Manager manifest repository",
       "language": null,
       "stars": 11468,
-      "forks": 15349,
+      "forks": 15365,
       "topics": [
         "hacktoberfest"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T17:56:37Z",
+      "pushed_at": "2026-12-20T21:06:41Z",
       "created_at": "2019-07-16T22:21:48Z",
       "updated_at": "2026-12-20T16:03:07Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6154722?v=4",
@@ -4763,8 +4763,8 @@
       "description": "The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.",
       "description_ko": "The customization marketplace for Windows and programs. Customize the taskbar, Start menu, File Explorer and more.",
       "language": "Rust",
-      "stars": 10671,
-      "forks": 301,
+      "stars": 10673,
+      "forks": 302,
       "topics": [
         "api-hooking",
         "customization",
@@ -4790,7 +4790,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-03T16:12:38Z",
       "created_at": "2022-01-15T11:51:37Z",
-      "updated_at": "2026-12-20T16:38:26Z",
+      "updated_at": "2026-12-20T20:54:21Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/95488203?v=4",
       "owner_login": "ramensoftware",
       "license": "GPL-3.0"
@@ -4803,7 +4803,7 @@
       "description": "A tiling window manager for X11",
       "description_ko": "A tiling window manager for X11",
       "language": "C",
-      "stars": 10652,
+      "stars": 10654,
       "forks": 843,
       "topics": [
         "bsd",
@@ -4817,7 +4817,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-11-01T09:36:16Z",
       "created_at": "2015-02-04T09:23:51Z",
-      "updated_at": "2026-12-20T12:39:33Z",
+      "updated_at": "2026-12-20T19:39:49Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7904352?v=4",
       "owner_login": "i3",
       "license": "BSD-3-Clause"
@@ -4830,7 +4830,7 @@
       "description": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
       "description_ko": "A native macOS launcher built for productivity. Fast, lightweight, and open source.",
       "language": "Swift",
-      "stars": 10628,
+      "stars": 10627,
       "forks": 699,
       "topics": [
         "app-launcher",
@@ -4844,9 +4844,9 @@
         "window-manager"
       ],
       "category": "런처·생산성",
-      "pushed_at": "2026-12-20T13:29:49Z",
+      "pushed_at": "2026-12-20T20:10:40Z",
       "created_at": "2026-06-29T15:18:26Z",
-      "updated_at": "2026-12-20T17:42:24Z",
+      "updated_at": "2026-12-20T19:30:54Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/14371506?v=4",
       "owner_login": "abue-ammar",
       "license": "NOASSERTION"
@@ -4859,7 +4859,7 @@
       "description": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
       "description_ko": "把本机 Wallpaper Engine 的壁纸搬进 DSH 网页界面：场景壁纸由内置 MIT 开源引擎 WebWallGL 实时 WebGL 渲染（粒子 / puppet 骨骼 / SceneScript / 音频反应 / 鼠标交互），失败自动降级内嵌 MP4 与场景静态帧；Web 壁纸严格沙箱 + WE API；iOS 风格液态玻璃 UI 高度自定义，遮挡暂停省电、ffmpeg 帧率上限转码、系统音频频谱与 Now Playing、自定义上传与自动轮播；设置存宿主端，对 agent 零 token 开销。Windows / macOS / Linux 三平台原生（同一个包、同一条命令）。",
       "language": "JavaScript",
-      "stars": 10320,
+      "stars": 10322,
       "forks": 148,
       "topics": [
         "deepseek-harness",
@@ -4875,7 +4875,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-20T12:38:58Z",
       "created_at": "2026-08-16T16:04:08Z",
-      "updated_at": "2026-12-20T17:38:42Z",
+      "updated_at": "2026-12-20T19:16:40Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/182482545?v=4",
       "owner_login": "elysia395",
       "license": "MIT"
@@ -4888,8 +4888,8 @@
       "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "description_ko": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
       "language": "TypeScript",
-      "stars": 9978,
-      "forks": 1278,
+      "stars": 9988,
+      "forks": 1279,
       "topics": [
         "agent",
         "ai-chat",
@@ -4915,7 +4915,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T14:29:01Z",
       "created_at": "2026-03-24T21:52:47Z",
-      "updated_at": "2026-12-20T17:53:48Z",
+      "updated_at": "2026-12-20T21:03:23Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/224399100?v=4",
       "owner_login": "PurpleDoubleD",
       "license": "AGPL-3.0"
@@ -4928,7 +4928,7 @@
       "description": "Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU",
       "description_ko": "Desktop app to generate 3D models from images or prompt using local AI — runs entirely on your GPU",
       "language": "TypeScript",
-      "stars": 9102,
+      "stars": 9103,
       "forks": 875,
       "topics": [
         "3d",
@@ -4942,7 +4942,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-09T09:30:28Z",
       "created_at": "2026-03-17T18:02:35Z",
-      "updated_at": "2026-12-20T17:05:57Z",
+      "updated_at": "2026-12-20T18:46:51Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/63157773?v=4",
       "owner_login": "lightningpixel",
       "license": "MIT"
@@ -4955,7 +4955,7 @@
       "description": "Improve keyboard comfort and usability with advanced customization",
       "description_ko": "Improve keyboard comfort and usability with advanced customization",
       "language": "Rust",
-      "stars": 8224,
+      "stars": 8225,
       "forks": 327,
       "topics": [
         "cross-platform",
@@ -4972,7 +4972,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T04:40:49Z",
       "created_at": "2022-04-18T04:43:42Z",
-      "updated_at": "2026-12-20T06:52:30Z",
+      "updated_at": "2026-12-20T20:30:04Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6634136?v=4",
       "owner_login": "jtroo",
       "license": "LGPL-3.0"
@@ -5004,13 +5004,13 @@
       "description": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "description_ko": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
       "language": "Rust",
-      "stars": 8180,
+      "stars": 8181,
       "forks": 684,
       "topics": [],
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T01:47:58Z",
       "created_at": "2026-03-02T00:38:18Z",
-      "updated_at": "2026-12-20T15:07:18Z",
+      "updated_at": "2026-12-20T18:57:16Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/8827798?v=4",
       "owner_login": "xingkongliang",
       "license": "MIT"
@@ -5023,13 +5023,13 @@
       "description": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "description_ko": "Run Mac apps on Windows in separate windows or use the full desktop in Mac mode. Generally stable with macOS Tahoe; macOS 27 remains experimental. Download only from the official repository: https://github.com/mxhm11cr/WSM/releases",
       "language": "C++",
-      "stars": 8075,
-      "forks": 515,
+      "stars": 8086,
+      "forks": 516,
       "topics": [],
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T17:05:09Z",
       "created_at": "2026-12-02T08:36:55Z",
-      "updated_at": "2026-12-20T17:01:35Z",
+      "updated_at": "2026-12-20T20:44:09Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/100222176?v=4",
       "owner_login": "mxhm11cr",
       "license": "Apache-2.0"
@@ -5042,15 +5042,15 @@
       "description": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
       "description_ko": "Show the battery level of wireless mice, headsets, keyboards and controllers on the Windows 10/11 taskbar. Lightweight tray app, no vendor software needed. Supports Logitech, Razer, SteelSeries, Corsair, HyperX, Glorious, PS4/PS5 DualSense, Xbox and Bluetooth devices.",
       "language": "C++",
-      "stars": 8023,
-      "forks": 658,
+      "stars": 8033,
+      "forks": 659,
       "topics": [
         "krispy-tools"
       ],
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-14T19:58:32Z",
       "created_at": "2026-11-16T19:28:29Z",
-      "updated_at": "2026-12-20T17:21:14Z",
+      "updated_at": "2026-12-20T21:02:46Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/85200472?v=4",
       "owner_login": "krisgfx9",
       "license": "GPL-3.0"
@@ -5103,7 +5103,7 @@
       "description": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
       "description_ko": "ClawX is a desktop app that provides a graphical interface for OpenClaw AI agents. It turns CLI-based AI orchestration into a desktop experience without using the terminal. China website is https://clawx.com.cn.",
       "language": "TypeScript",
-      "stars": 7584,
+      "stars": 7585,
       "forks": 1129,
       "topics": [
         "agent",
@@ -5118,7 +5118,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T13:12:57Z",
       "created_at": "2026-02-05T13:58:36Z",
-      "updated_at": "2026-12-20T07:19:11Z",
+      "updated_at": "2026-12-20T19:30:51Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/234340495?v=4",
       "owner_login": "ValueCell-ai",
       "license": "MIT"
@@ -5131,8 +5131,8 @@
       "description": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
       "description_ko": "Safety-first disk cleaner and space analyzer for macOS, Windows and Linux, with duplicate cleanup, app uninstall, startup management, system optimization, and maintenance.",
       "language": "Rust",
-      "stars": 7401,
-      "forks": 516,
+      "stars": 7408,
+      "forks": 518,
       "topics": [
         "app-uninstaller",
         "cache-cleaner",
@@ -5158,7 +5158,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-19T13:42:21Z",
       "created_at": "2026-08-01T03:00:29Z",
-      "updated_at": "2026-12-20T17:43:34Z",
+      "updated_at": "2026-12-20T20:53:45Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/4928832?v=4",
       "owner_login": "harry0703",
       "license": "GPL-3.0"
@@ -5171,8 +5171,8 @@
       "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "description_ko": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
       "language": "JavaScript",
-      "stars": 7171,
-      "forks": 620,
+      "stars": 7210,
+      "forks": 626,
       "topics": [
         "android",
         "apple-ecosystem",
@@ -5198,7 +5198,7 @@
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-20T04:55:59Z",
       "created_at": "2026-10-14T01:19:02Z",
-      "updated_at": "2026-12-20T17:59:46Z",
+      "updated_at": "2026-12-20T21:05:50Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/70461117?v=4",
       "owner_login": "InukaAsith",
       "license": "GPL-3.0"
@@ -5211,8 +5211,8 @@
       "description": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
       "description_ko": "Orkas is an open-source (MIT), local-first AI team for your desktop: a Commander turns your goal into to-dos and coordinates 16 built-in specialist agents plus Claude Code, Codex, OpenCode, OpenClaw and Hermes, with projects, scheduled automations and connectors. Free app for macOS & Windows; built-in models or your own keys.",
       "language": "JavaScript",
-      "stars": 6451,
-      "forks": 432,
+      "stars": 6452,
+      "forks": 433,
       "topics": [
         "agent-collaboration",
         "agent-harness",
@@ -5238,7 +5238,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-19T22:36:10Z",
       "created_at": "2026-04-29T12:19:08Z",
-      "updated_at": "2026-12-20T17:33:18Z",
+      "updated_at": "2026-12-20T18:46:47Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/217779447?v=4",
       "owner_login": "Orkas-AI",
       "license": "MIT"
@@ -5311,7 +5311,7 @@
         "writing-assistant"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T10:45:36Z",
+      "pushed_at": "2026-12-20T20:42:16Z",
       "created_at": "2026-05-21T13:22:06Z",
       "updated_at": "2026-12-20T12:29:45Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/292492812?v=4",
@@ -5326,7 +5326,7 @@
       "description": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
       "description_ko": "视频转字幕、字幕翻译、AI 配音与声音克隆、字幕烧录——免费开源的一站式桌面工具。基于 Whisper / FunASR 等本地模型离线语音转文字，批量处理 + 全平台 GPU 加速，跨 Windows / macOS / Linux。Free, open-source desktop app to generate, translate, dub & burn video subtitles — local Whisper speech-to-text, AI dubbing & voice cloning, offline, GPU-accelerated.",
       "language": "TypeScript",
-      "stars": 6377,
+      "stars": 6378,
       "forks": 524,
       "topics": [
         "deepseek",
@@ -5345,7 +5345,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-19T13:21:33Z",
       "created_at": "2024-05-21T09:33:49Z",
-      "updated_at": "2026-12-20T15:39:08Z",
+      "updated_at": "2026-12-20T19:13:04Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/7866330?v=4",
       "owner_login": "buxuku",
       "license": "MIT"
@@ -5358,13 +5358,13 @@
       "description": "Desktop customization tool for Windows",
       "description_ko": "Desktop customization tool for Windows",
       "language": "C++",
-      "stars": 6250,
+      "stars": 6251,
       "forks": 653,
       "topics": [],
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-20T09:55:17Z",
       "created_at": "2012-03-31T18:17:34Z",
-      "updated_at": "2026-12-20T13:46:31Z",
+      "updated_at": "2026-12-20T19:27:38Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1533020?v=4",
       "owner_login": "rainmeter",
       "license": "GPL-2.0"
@@ -5406,7 +5406,7 @@
       "description_ko": "Open source device layer for AI coding agents: a CLI, MCP server, and typed Node.js API to control mobile, web, TV, wearables, and desktop apps on devices and simulators, locally or in the cloud.",
       "language": "TypeScript",
       "stars": 5820,
-      "forks": 469,
+      "forks": 470,
       "topics": [
         "adb",
         "agentic-ai",
@@ -5442,13 +5442,13 @@
       "description": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer.",
       "description_ko": "Free, offline checks for known mercenary spyware on Windows, Mac, Linux, iPhone and Android - plus the doors left open, suspicious links, emails, files and QR codes, your accounts, home network and nearby trackers. Apps with a window, 27 languages. Nothing leaves your computer.",
       "language": "Python",
-      "stars": 5582,
+      "stars": 5584,
       "forks": 578,
       "topics": [],
       "category": "윈도우 유틸",
       "pushed_at": "2026-12-18T17:52:07Z",
       "created_at": "2026-10-25T14:41:34Z",
-      "updated_at": "2026-12-20T17:15:52Z",
+      "updated_at": "2026-12-20T19:25:58Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/39777629?v=4",
       "owner_login": "interplains",
       "license": "Apache-2.0"
@@ -5461,8 +5461,8 @@
       "description": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "description_ko": "Fast, native YouTube Music desktop app for Windows, macOS and Linux, built in Rust. No Electron, synced karaoke lyrics, 30 themes.",
       "language": "Rust",
-      "stars": 5472,
-      "forks": 493,
+      "stars": 5496,
+      "forks": 494,
       "topics": [
         "cross-platform",
         "desktop-app",
@@ -5485,9 +5485,9 @@
         "youtube-music-desktop"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T11:34:23Z",
+      "pushed_at": "2026-12-20T20:05:03Z",
       "created_at": "2026-10-06T21:39:16Z",
-      "updated_at": "2026-12-20T17:59:53Z",
+      "updated_at": "2026-12-20T21:06:11Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/82706397?v=4",
       "owner_login": "grapedjuice",
       "license": "GPL-3.0"
@@ -5500,7 +5500,7 @@
       "description": "GreenTunnel is an anti-censorship utility designed to bypass the DPI system that is put in place by various ISPs to block access to certain websites.",
       "description_ko": "GreenTunnel is an anti-censorship utility designed to bypass the DPI system that is put in place by various ISPs to block access to certain websites.",
       "language": "TypeScript",
-      "stars": 5132,
+      "stars": 5133,
       "forks": 323,
       "topics": [
         "deep-packet-inspection",
@@ -5516,7 +5516,7 @@
       "category": "시스템·모니터링",
       "pushed_at": "2026-10-30T05:18:20Z",
       "created_at": "2019-03-15T07:51:30Z",
-      "updated_at": "2026-12-20T05:13:15Z",
+      "updated_at": "2026-12-20T20:47:57Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9386624?v=4",
       "owner_login": "SadeghHayeri",
       "license": "MIT"
@@ -5529,7 +5529,7 @@
       "description": "An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active window tracking, and a dynamic floating UI with reactive facial expressions.",
       "description_ko": "An autonomous, context-aware AI desktop companion. Built with Python, featuring real-time screen vision, custom ONNX voice synthesis, active window tracking, and a dynamic floating UI with reactive facial expressions.",
       "language": "Python",
-      "stars": 5126,
+      "stars": 5125,
       "forks": 4,
       "topics": [
         "ai",
@@ -5548,7 +5548,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-07-07T07:01:46Z",
       "created_at": "2026-05-02T08:37:11Z",
-      "updated_at": "2026-12-20T09:09:30Z",
+      "updated_at": "2026-12-20T19:25:23Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/123323526?v=4",
       "owner_login": "AhmadHassan-BTed",
       "license": "MIT"
@@ -5561,7 +5561,7 @@
       "description": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "description_ko": "A Flutter LLM Chat Client. Support Mobile & Desktop.",
       "language": "Dart",
-      "stars": 5108,
+      "stars": 5109,
       "forks": 595,
       "topics": [
         "ai",
@@ -5579,7 +5579,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T05:57:33Z",
       "created_at": "2025-08-29T08:57:55Z",
-      "updated_at": "2026-12-20T17:49:05Z",
+      "updated_at": "2026-12-20T21:03:54Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/49580479?v=4",
       "owner_login": "Chevey339",
       "license": "AGPL-3.0"
@@ -5592,7 +5592,7 @@
       "description": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
       "description_ko": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
       "language": "Rust",
-      "stars": 5037,
+      "stars": 5039,
       "forks": 625,
       "topics": [
         "acp",
@@ -5613,9 +5613,9 @@
         "worktrees"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T16:06:41Z",
+      "pushed_at": "2026-12-20T18:37:40Z",
       "created_at": "2026-02-09T09:22:50Z",
-      "updated_at": "2026-12-20T12:01:28Z",
+      "updated_at": "2026-12-20T19:59:12Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/338158432?v=4",
       "owner_login": "spacering-net",
       "license": "Apache-2.0"
@@ -5647,7 +5647,7 @@
       "description": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "description_ko": "SSH, SFTP, port forwarding, VNC/RDP and an AI assistant、MCP in one native window — a Go desktop app built on Viva, with no webview.",
       "language": "Go",
-      "stars": 4941,
+      "stars": 4944,
       "forks": 459,
       "topics": [
         "ai-assistant",
@@ -5665,7 +5665,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T17:26:19Z",
       "created_at": "2026-10-22T09:56:24Z",
-      "updated_at": "2026-12-20T16:52:35Z",
+      "updated_at": "2026-12-20T20:15:42Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/77960507?v=4",
       "owner_login": "t8y2",
       "license": "Apache-2.0"
@@ -5678,7 +5678,7 @@
       "description": "Wallpaper Engine backgrounds for Linux!",
       "description_ko": "Wallpaper Engine backgrounds for Linux!",
       "language": "C++",
-      "stars": 4798,
+      "stars": 4797,
       "forks": 259,
       "topics": [
         "linux",
@@ -5689,7 +5689,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-10-30T00:52:55Z",
       "created_at": "2018-08-27T14:30:29Z",
-      "updated_at": "2026-12-20T15:40:41Z",
+      "updated_at": "2026-12-20T20:54:46Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/751307?v=4",
       "owner_login": "Almamu",
       "license": "GPL-3.0"
@@ -5702,7 +5702,7 @@
       "description": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "description_ko": "Local-first desktop app with multi-device sync. Track token usage, costs, limits, and sessions across 57+ AI coding tools — Claude Code, Codex, Cursor, OpenCode, Antigravity, OpenClaw, and more.",
       "language": "JavaScript",
-      "stars": 4792,
+      "stars": 4794,
       "forks": 456,
       "topics": [
         "ai",
@@ -5727,9 +5727,9 @@
         "windows"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:51:49Z",
+      "pushed_at": "2026-12-20T19:19:11Z",
       "created_at": "2026-05-19T09:33:54Z",
-      "updated_at": "2026-12-20T17:09:20Z",
+      "updated_at": "2026-12-20T19:42:24Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/81982673?v=4",
       "owner_login": "Javis603",
       "license": "MIT"
@@ -5742,8 +5742,8 @@
       "description": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
       "description_ko": "nanoMuse: an open-source personal agent for every device you own. One agent with a name and a look of its own that does things, keeps working while the app is closed, remembers you, and asks before anything you cannot undo. On Android, iPhone and iPad, Windows / macOS / Linux and in the browser; your phone's screen and your computer as its hands.",
       "language": "Kotlin",
-      "stars": 4747,
-      "forks": 602,
+      "stars": 4749,
+      "forks": 604,
       "topics": [
         "agent-skills",
         "ai-agent",
@@ -5767,7 +5767,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T03:22:22Z",
       "created_at": "2026-09-23T06:13:06Z",
-      "updated_at": "2026-12-20T16:51:14Z",
+      "updated_at": "2026-12-20T21:09:12Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/332792686?v=4",
       "owner_login": "nano-muse",
       "license": "GPL-3.0"
@@ -5780,7 +5780,7 @@
       "description": "原样镜像官方 Codex 桌面应用:每 15 分钟探测、SHA256 可校验、国内直连下载、 Mac 可增量更新 | Verbatim, verifiable mirror of the official Codex desktop app — probed every 15 min, with a Sparkle delta-update feed.",
       "description_ko": "原样镜像官方 Codex 桌面应用:每 15 分钟探测、SHA256 可校验、国内直连下载、 Mac 可增量更新 | Verbatim, verifiable mirror of the official Codex desktop app — probed every 15 min, with a Sparkle delta-update feed.",
       "language": "Shell",
-      "stars": 4606,
+      "stars": 4608,
       "forks": 205,
       "topics": [
         "codex-app",
@@ -5795,7 +5795,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-19T05:01:54Z",
       "created_at": "2026-05-06T07:36:42Z",
-      "updated_at": "2026-12-20T15:48:46Z",
+      "updated_at": "2026-12-20T19:57:52Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/48670012?v=4",
       "owner_login": "Wangnov",
       "license": "MIT"
@@ -6013,7 +6013,7 @@
         "zcode"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T12:26:28Z",
+      "pushed_at": "2026-12-20T18:28:24Z",
       "created_at": "2026-02-15T12:36:33Z",
       "updated_at": "2026-12-20T14:52:49Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/244278055?v=4",
@@ -6094,13 +6094,13 @@
       "description": "🏆 Self Hosted Gen AI desktop app. Free alternative to Higgsfield, OpenArt, Freepik....",
       "description_ko": "🏆 Self Hosted Gen AI desktop app. Free alternative to Higgsfield, OpenArt, Freepik....",
       "language": "TypeScript",
-      "stars": 3472,
+      "stars": 3473,
       "forks": 391,
       "topics": [],
       "category": "자동화",
       "pushed_at": "2026-09-17T07:05:07Z",
       "created_at": "2026-04-12T11:02:32Z",
-      "updated_at": "2026-12-20T08:59:53Z",
+      "updated_at": "2026-12-20T19:43:30Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/9384676?v=4",
       "owner_login": "SegFault42",
       "license": null
@@ -6150,7 +6150,7 @@
       "description": "Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for UE4/5 games",
       "description_ko": "Injectable LUA scripting system, SDK generator, live property editor and other dumping utilities for UE4/5 games",
       "language": "C++",
-      "stars": 3327,
+      "stars": 3328,
       "forks": 595,
       "topics": [
         "lua",
@@ -6163,7 +6163,7 @@
       "category": "시스템·모니터링",
       "pushed_at": "2026-12-18T12:23:58Z",
       "created_at": "2022-11-03T17:42:45Z",
-      "updated_at": "2026-12-20T15:37:10Z",
+      "updated_at": "2026-12-20T18:02:54Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/117089903?v=4",
       "owner_login": "UE4SS-RE",
       "license": "MIT"
@@ -6215,7 +6215,7 @@
       "description": "(Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-assisted development workflows in one desktop app.",
       "description_ko": "(Crystal is now Nimbalyst) Run multiple Codex and Claude Code AI sessions in parallel git worktrees. Test, compare approaches & manage AI-assisted development workflows in one desktop app.",
       "language": "TypeScript",
-      "stars": 3133,
+      "stars": 3134,
       "forks": 195,
       "topics": [
         "agentic-ai",
@@ -6235,7 +6235,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-02-26T21:48:10Z",
       "created_at": "2025-06-05T23:54:39Z",
-      "updated_at": "2026-12-20T15:24:29Z",
+      "updated_at": "2026-12-20T18:42:31Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/165948090?v=4",
       "owner_login": "stravu",
       "license": "MIT"
@@ -6321,32 +6321,6 @@
       "license": "GPL-3.0"
     },
     {
-      "id": 1070881665,
-      "name": "aio-usb-drive",
-      "full_name": "fathulfahmy/aio-usb-drive",
-      "html_url": "https://github.com/fathulfahmy/aio-usb-drive",
-      "description": "Guide to building a Ventoy multiboot USB drive with curated rescue tools, OS installers, and utilities. Documentation only — no ISOs or binaries are hosted here.",
-      "description_ko": "Guide to building a Ventoy multiboot USB drive with curated rescue tools, OS installers, and utilities. Documentation only — no ISOs or binaries are hosted here.",
-      "language": null,
-      "stars": 2817,
-      "forks": 172,
-      "topics": [
-        "bootable-usb",
-        "multiboot-usb",
-        "os-installer",
-        "system-rescue",
-        "usb-drive",
-        "ventoy"
-      ],
-      "category": "시스템·모니터링",
-      "pushed_at": "2026-12-20T11:52:57Z",
-      "created_at": "2025-10-06T15:02:22Z",
-      "updated_at": "2026-12-20T12:03:22Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/100550389?v=4",
-      "owner_login": "fathulfahmy",
-      "license": "MIT"
-    },
-    {
       "id": 1444635695,
       "name": "muse4ai",
       "full_name": "andrew-babo/muse4ai",
@@ -6354,7 +6328,7 @@
       "description": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
       "description_ko": "Muse4AI — open-source desktop app that gives your Muse accounts lasting AI employees (identity, memory, skills) and lets Claude, ChatGPT, Cursor and other agents brief them over MCP, REST or CLI. Local-first. Windows + experimental Linux. Not affiliated with Meta.",
       "language": "TypeScript",
-      "stars": 2780,
+      "stars": 2783,
       "forks": 164,
       "topics": [
         "agent-skills",
@@ -6381,7 +6355,7 @@
       "category": "AI·LLM",
       "pushed_at": "2026-12-20T07:44:27Z",
       "created_at": "2026-11-03T17:45:18Z",
-      "updated_at": "2026-12-20T17:06:34Z",
+      "updated_at": "2026-12-20T20:24:21Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/204065716?v=4",
       "owner_login": "andrew-babo",
       "license": "MIT"
@@ -6394,7 +6368,7 @@
       "description": "🛜 100+ offline-first networking tools and utilities",
       "description_ko": "🛜 100+ offline-first networking tools and utilities",
       "language": "Svelte",
-      "stars": 2753,
+      "stars": 2754,
       "forks": 239,
       "topics": [
         "docker",
@@ -6407,7 +6381,7 @@
       "category": "개발 도구",
       "pushed_at": "2026-10-09T14:53:55Z",
       "created_at": "2025-09-27T09:43:42Z",
-      "updated_at": "2026-12-18T11:49:53Z",
+      "updated_at": "2026-12-20T19:35:36Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1862727?v=4",
       "owner_login": "lissy93",
       "license": "MIT"
@@ -6463,8 +6437,8 @@
       "description": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "description_ko": "Native iOS and Android client for Open WebUI, LibreChat, direct OpenAI-compatible and Ollama endpoints, and Hermes agents, with a desktop app for macOS, Windows and Linux.",
       "language": "Dart",
-      "stars": 2655,
-      "forks": 308,
+      "stars": 2656,
+      "forks": 307,
       "topics": [
         "ai-agents",
         "ai-assistant",
@@ -6488,9 +6462,9 @@
         "selfhosted"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T18:00:04Z",
+      "pushed_at": "2026-12-20T20:35:53Z",
       "created_at": "2025-08-09T19:46:53Z",
-      "updated_at": "2026-12-20T16:04:16Z",
+      "updated_at": "2026-12-20T19:17:44Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/172976095?v=4",
       "owner_login": "cogwheel0",
       "license": "GPL-3.0"
@@ -6590,7 +6564,7 @@
       "description": "Video wallpaper for Linux. Written in Python. 🐍",
       "description_ko": "Video wallpaper for Linux. Written in Python. 🐍",
       "language": "Python",
-      "stars": 2171,
+      "stars": 2172,
       "forks": 87,
       "topics": [
         "linux",
@@ -6604,7 +6578,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-07-09T17:57:39Z",
       "created_at": "2020-03-01T19:15:37Z",
-      "updated_at": "2026-12-20T10:02:47Z",
+      "updated_at": "2026-12-20T18:10:53Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/25530920?v=4",
       "owner_login": "jeffshee",
       "license": "GPL-3.0"
@@ -6678,7 +6652,7 @@
       "description": "Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+.",
       "description_ko": "Wallpaper Engine wallpapers on your Mac. A free, open-source app that plays scene, video and web wallpapers from the Steam Workshop. Apple silicon, macOS 15+.",
       "language": "Swift",
-      "stars": 1869,
+      "stars": 1870,
       "forks": 73,
       "topics": [
         "animated-wallpaper",
@@ -6703,7 +6677,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-19T15:16:23Z",
       "created_at": "2026-09-14T14:43:38Z",
-      "updated_at": "2026-12-20T14:42:18Z",
+      "updated_at": "2026-12-20T20:34:33Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/334147233?v=4",
       "owner_login": "MMFoundation",
       "license": "GPL-3.0"
@@ -6775,7 +6749,7 @@
       "description": "An aesthetics-first wallpaper selector, engine and theming application with extreme performance that supports images, videos and Wallpaper Engine Scenes. Wallpaper-based theming with Matugen and granular colour fixing as well! Also has a built in Wallhaven.cc & Steam browser because why not. Join us on discord - https://discord.gg/cgxy8EEVmz",
       "description_ko": "An aesthetics-first wallpaper selector, engine and theming application with extreme performance that supports images, videos and Wallpaper Engine Scenes. Wallpaper-based theming with Matugen and granular colour fixing as well! Also has a built in Wallhaven.cc & Steam browser because why not. Join us on discord - https://discord.gg/cgxy8EEVmz",
       "language": "Rust",
-      "stars": 1719,
+      "stars": 1720,
       "forks": 48,
       "topics": [
         "archlinux",
@@ -6794,9 +6768,9 @@
         "wallpaper-theme"
       ],
       "category": "데스크톱 꾸미기",
-      "pushed_at": "2026-12-08T06:31:23Z",
+      "pushed_at": "2026-12-20T19:00:24Z",
       "created_at": "2026-04-05T19:32:56Z",
-      "updated_at": "2026-12-20T12:30:09Z",
+      "updated_at": "2026-12-20T20:22:38Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/17192184?v=4",
       "owner_login": "liixini",
       "license": "MIT"
@@ -6962,13 +6936,13 @@
       "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "description_ko": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
       "language": "Swift",
-      "stars": 1407,
-      "forks": 102,
+      "stars": 1417,
+      "forks": 104,
       "topics": [],
       "category": "시스템·모니터링",
-      "pushed_at": "2026-12-20T17:56:51Z",
+      "pushed_at": "2026-12-20T19:04:26Z",
       "created_at": "2026-12-12T11:38:12Z",
-      "updated_at": "2026-12-20T17:57:34Z",
+      "updated_at": "2026-12-20T21:08:47Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/99124359?v=4",
       "owner_login": "huami1314",
       "license": "GPL-3.0"
@@ -6982,7 +6956,7 @@
       "description_ko": "Native Ubuntu control center for agent usage, system utilities, media, clipboard, emoji and GNOME integration.",
       "language": "Rust",
       "stars": 1358,
-      "forks": 194,
+      "forks": 199,
       "topics": [
         "gnome",
         "linux",
@@ -7242,7 +7216,7 @@
       "forks": 10,
       "topics": [],
       "category": "시스템·모니터링",
-      "pushed_at": "2026-12-20T13:27:10Z",
+      "pushed_at": "2026-12-20T19:30:42Z",
       "created_at": "2023-06-19T12:03:37Z",
       "updated_at": "2026-12-19T19:16:34Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/140247736?v=4",
@@ -7454,7 +7428,7 @@
       "description": "Free MIT AI coding agent —  bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.",
       "description_ko": "Free MIT AI coding agent —  bring Claude, GPT, Gemini, DeepSeek, Ollama +50 more. Swarm mode, 40+ tools, browser & desktop automation, built in Rust.",
       "language": "Rust",
-      "stars": 787,
+      "stars": 791,
       "forks": 63,
       "topics": [
         "agentic-ai",
@@ -7479,9 +7453,9 @@
         "terminal"
       ],
       "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:02:03Z",
+      "pushed_at": "2026-12-20T18:52:12Z",
       "created_at": "2026-09-01T09:57:03Z",
-      "updated_at": "2026-12-20T17:29:18Z",
+      "updated_at": "2026-12-20T20:48:55Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/66541902?v=4",
       "owner_login": "dragonked2",
       "license": "MIT"
@@ -7769,7 +7743,7 @@
       "description": "A curated list of modern alternatives to classic command-line tools. Faster, prettier, smarter replacements for the Unix utilities you use every day.",
       "description_ko": "A curated list of modern alternatives to classic command-line tools. Faster, prettier, smarter replacements for the Unix utilities you use every day.",
       "language": null,
-      "stars": 479,
+      "stars": 480,
       "forks": 27,
       "topics": [
         "awesome",
@@ -7788,7 +7762,7 @@
       "category": "개발 도구",
       "pushed_at": "2026-12-11T21:52:40Z",
       "created_at": "2026-04-15T03:02:03Z",
-      "updated_at": "2026-12-19T05:12:50Z",
+      "updated_at": "2026-12-20T20:38:58Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/39922405?v=4",
       "owner_login": "thegdsks",
       "license": "CC0-1.0"
@@ -7820,7 +7794,7 @@
       "description": "A curated list of apps, launchers, tv utilities, management tools, guides, and resources for webOS TVs.",
       "description_ko": "A curated list of apps, launchers, tv utilities, management tools, guides, and resources for webOS TVs.",
       "language": null,
-      "stars": 432,
+      "stars": 434,
       "forks": 38,
       "topics": [
         "awesome",
@@ -7837,7 +7811,7 @@
       "category": "런처·생산성",
       "pushed_at": "2026-12-16T08:07:45Z",
       "created_at": "2026-10-22T19:33:03Z",
-      "updated_at": "2026-12-20T09:20:19Z",
+      "updated_at": "2026-12-20T19:39:46Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/22731161?v=4",
       "owner_login": "tolgakurtuluss",
       "license": "CC0-1.0"
@@ -8164,6 +8138,45 @@
       "license": "GPL-3.0"
     },
     {
+      "id": 1482768721,
+      "name": "dreamshift",
+      "full_name": "dreamshiftdev/dreamshift",
+      "html_url": "https://github.com/dreamshiftdev/dreamshift",
+      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "description_ko": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
+      "language": "TypeScript",
+      "stars": 272,
+      "forks": 513,
+      "topics": [
+        "agents",
+        "ai-agent",
+        "ai-agents",
+        "android",
+        "anthropic",
+        "automation",
+        "background-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "electron",
+        "inbox",
+        "ios",
+        "linux",
+        "llm",
+        "macos",
+        "mcp",
+        "self-hosted",
+        "windows"
+      ],
+      "category": "AI·LLM",
+      "pushed_at": "2026-12-20T21:09:43Z",
+      "created_at": "2026-12-03T22:49:52Z",
+      "updated_at": "2026-12-20T20:20:57Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/370485008?v=4",
+      "owner_login": "dreamshiftdev",
+      "license": "MIT"
+    },
+    {
       "id": 403036914,
       "name": "Major-project-list",
       "full_name": "ManojKumarPatnaik/Major-project-list",
@@ -8280,45 +8293,6 @@
       "license": "AGPL-3.0"
     },
     {
-      "id": 1482768721,
-      "name": "dreamshift",
-      "full_name": "dreamshiftdev/dreamshift",
-      "html_url": "https://github.com/dreamshiftdev/dreamshift",
-      "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "description_ko": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model, web, desktop and phone apps.",
-      "language": "TypeScript",
-      "stars": 263,
-      "forks": 511,
-      "topics": [
-        "agents",
-        "ai-agent",
-        "ai-agents",
-        "android",
-        "anthropic",
-        "automation",
-        "background-agents",
-        "claude",
-        "claude-code",
-        "codex",
-        "electron",
-        "inbox",
-        "ios",
-        "linux",
-        "llm",
-        "macos",
-        "mcp",
-        "self-hosted",
-        "windows"
-      ],
-      "category": "AI·LLM",
-      "pushed_at": "2026-12-20T17:59:31Z",
-      "created_at": "2026-12-03T22:49:52Z",
-      "updated_at": "2026-12-20T17:43:58Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/370485008?v=4",
-      "owner_login": "dreamshiftdev",
-      "license": "MIT"
-    },
-    {
       "id": 685412993,
       "name": "Classic-Repair-Toolbox",
       "full_name": "HovKlan-DH/Classic-Repair-Toolbox",
@@ -8338,7 +8312,7 @@
         "troubleshooting"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-18T19:11:57Z",
+      "pushed_at": "2026-12-20T19:33:42Z",
       "created_at": "2023-08-31T07:09:23Z",
       "updated_at": "2026-12-16T21:41:50Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/74433222?v=4",
@@ -8668,6 +8642,46 @@
       "license": "MIT"
     },
     {
+      "id": 1091550648,
+      "name": "best_shizuku_apps_for_android_no_root",
+      "full_name": "krishna3163/best_shizuku_apps_for_android_no_root",
+      "html_url": "https://github.com/krishna3163/best_shizuku_apps_for_android_no_root",
+      "description": "Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, privacy tools, and root alternatives.",
+      "description_ko": "Curated Shizuku and no-root Android apps, wireless ADB tools, debloat utilities, privacy tools, and root alternatives.",
+      "language": "Python",
+      "stars": 215,
+      "forks": 11,
+      "topics": [
+        "adb",
+        "android",
+        "android-app",
+        "android-application",
+        "android-apps",
+        "android-tools",
+        "debloating",
+        "no-root",
+        "privacy",
+        "privacy-first",
+        "privacy-focused",
+        "privacy-protection",
+        "privacy-tools",
+        "root-alternative",
+        "shizuku",
+        "shizuku-adb",
+        "shizuku-android",
+        "shizuku-api",
+        "shizuku-start",
+        "wireless-adb"
+      ],
+      "category": "개발 도구",
+      "pushed_at": "2026-12-20T21:11:42Z",
+      "created_at": "2025-11-07T07:06:57Z",
+      "updated_at": "2026-12-20T08:02:51Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/96763880?v=4",
+      "owner_login": "krishna3163",
+      "license": "MIT"
+    },
+    {
       "id": 1318161506,
       "name": "convenient_window_free",
       "full_name": "ximizhou/convenient_window_free",
@@ -8905,7 +8919,7 @@
         "wine"
       ],
       "category": "윈도우 유틸",
-      "pushed_at": "2026-12-20T08:09:33Z",
+      "pushed_at": "2026-12-20T21:08:23Z",
       "created_at": "2026-06-09T23:29:48Z",
       "updated_at": "2026-12-11T07:28:45Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/29118895?v=4",
@@ -9025,7 +9039,7 @@
       "description": "Native Windows 11 Taskbar Styler, PBR Docks, Modular Desktop Widgets & Live Wallpaper Engine in Rust & C++",
       "description_ko": "Native Windows 11 Taskbar Styler, PBR Docks, Modular Desktop Widgets & Live Wallpaper Engine in Rust & C++",
       "language": "Rust",
-      "stars": 65,
+      "stars": 66,
       "forks": 5,
       "topics": [
         "customization",
@@ -9040,7 +9054,7 @@
       "category": "데스크톱 꾸미기",
       "pushed_at": "2026-12-19T10:07:22Z",
       "created_at": "2026-11-22T13:48:16Z",
-      "updated_at": "2026-12-20T01:06:49Z",
+      "updated_at": "2026-12-20T20:43:59Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/218135448?v=4",
       "owner_login": "Shreyas123g",
       "license": "GPL-3.0"
