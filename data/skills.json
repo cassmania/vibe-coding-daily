@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21T23:20:04.746Z",
+  "fetched_at": "2026-12-22T04:36:58.918Z",
   "fresh": [
     {
       "id": 1498756514,
@@ -7,7 +7,7 @@
       "html_url": "https://github.com/Prithvi-Web/cinematic-city-blender",
       "description": "A 10 second 8K film of Manhattan, built entirely with code in Blender. With the full guide, the source, and the Claude Code skill that makes more like it.",
       "language": "Python",
-      "stars": 497,
+      "stars": 511,
       "forks": 44,
       "topics": [],
       "created_at": "2026-12-16T05:16:47Z",
@@ -20,8 +20,8 @@
       "html_url": "https://github.com/ndragun92/gamedev-craft",
       "description": "Practical game development skills and guidelines for AI coding agents. Lessons from building and shipping real games. Compatible with Claude Code, Codex and other AI agents.",
       "language": "Python",
-      "stars": 295,
-      "forks": 28,
+      "stars": 296,
+      "forks": 30,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -46,7 +46,7 @@
       "html_url": "https://github.com/DanteboIz420/immersive-section-skill",
       "description": "Free skill for Claude and ChatGPT: turn one reference image and a messy idea into a 3D, scroll-driven website section. By Oversight Supply.",
       "language": null,
-      "stars": 246,
+      "stars": 247,
       "forks": 16,
       "topics": [
         "3d-website",
@@ -70,7 +70,7 @@
       "html_url": "https://github.com/JLSteenwyk/iris",
       "description": "Iris · The art of scientific visualization. 17 open-source agent skills for Claude Code, Codex and OpenCode to plot data, illustrate scientific figures, design graphical abstracts and infographics, and check color accessibility.",
       "language": "Python",
-      "stars": 238,
+      "stars": 242,
       "forks": 6,
       "topics": [
         "accessibility",
@@ -90,7 +90,7 @@
         "scientific-visualization"
       ],
       "created_at": "2026-12-18T23:02:15Z",
-      "pushed_at": "2026-12-21T08:37:10Z",
+      "pushed_at": "2026-12-22T04:08:29Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/17225603?v=4"
     },
     {
@@ -112,8 +112,8 @@
       "html_url": "https://github.com/nocodehack/animation-engine",
       "description": "Free skill for Claude Code or Codex that makes animated 9:16 Shorts in Python + ModernGL: story, voice with word times, camera, checks.",
       "language": "Python",
-      "stars": 160,
-      "forks": 37,
+      "stars": 164,
+      "forks": 40,
       "topics": [
         "animation",
         "claude-code",
@@ -132,7 +132,7 @@
       "html_url": "https://github.com/ZeeMaicee/project-blueprint",
       "description": "Project Blueprint — portable Agent Skill (SKILL.md) for OpenCode, Claude Code, Codex, Cursor & Copilot. Generates 14 project docs, AGENTS.md, a 21-doc vibe coding pack, phased plan, and security gates before code is written.",
       "language": "Perl",
-      "stars": 116,
+      "stars": 118,
       "forks": 14,
       "topics": [
         "agent-skills",
@@ -183,6 +183,30 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/19777967?v=4"
     },
     {
+      "id": 1505143237,
+      "full_name": "Motionsites-AI/walk-in-skill",
+      "html_url": "https://github.com/Motionsites-AI/walk-in-skill",
+      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
+      "language": null,
+      "stars": 106,
+      "forks": 9,
+      "topics": [
+        "3d",
+        "agent-skill",
+        "claude-code",
+        "claude-skill",
+        "html",
+        "interactive",
+        "landing-page",
+        "motionsites",
+        "scroll-animation",
+        "website-template"
+      ],
+      "created_at": "2026-12-21T04:40:02Z",
+      "pushed_at": "2026-12-21T05:09:35Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/348156401?v=4"
+    },
+    {
       "id": 1497877967,
       "full_name": "grimesprg/Paper-Review-And-Digest",
       "html_url": "https://github.com/grimesprg/Paper-Review-And-Digest",
@@ -222,8 +246,8 @@
       "html_url": "https://github.com/Harrypatria/senior-fde",
       "description": "Stop AI coding agents from hallucinating premature code. 11 Agent Skills for Claude, Cursor, Codex & Gemini that enforce traceable specs (BRD/SRD/UML) and governed ERP write-backs before a single line of MVP code is written. npx senior-fde",
       "language": "Python",
-      "stars": 95,
-      "forks": 52,
+      "stars": 98,
+      "forks": 53,
       "topics": [
         "agent-skills",
         "agentic-ai",
@@ -247,7 +271,7 @@
       "html_url": "https://github.com/suoha888/muse-swap",
       "description": "Video recasting handoffs for Muse · Codex, Claude Code, Antigravity & compatible agents · 中英双语换角 Skill · @SUOHA_AI",
       "language": "Python",
-      "stars": 88,
+      "stars": 94,
       "forks": 12,
       "topics": [],
       "created_at": "2026-12-18T12:09:46Z",
@@ -255,50 +279,13 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/260079142?v=4"
     },
     {
-      "id": 1505143237,
-      "full_name": "Motionsites-AI/walk-in-skill",
-      "html_url": "https://github.com/Motionsites-AI/walk-in-skill",
-      "description": "Walk-In Skill: make your AI agent build websites people walk into. A free skill for Claude Code, Codex and Cursor, plus six open-source walk-in sites with their build prompts. By MotionSites.",
-      "language": null,
-      "stars": 77,
-      "forks": 7,
-      "topics": [
-        "3d",
-        "agent-skill",
-        "claude-code",
-        "claude-skill",
-        "html",
-        "interactive",
-        "landing-page",
-        "motionsites",
-        "scroll-animation",
-        "website-template"
-      ],
-      "created_at": "2026-12-21T04:40:02Z",
-      "pushed_at": "2026-12-21T05:09:35Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/348156401?v=4"
-    },
-    {
-      "id": 1497070287,
-      "full_name": "mvrks-inc/image-to-live2d",
-      "html_url": "https://github.com/mvrks-inc/image-to-live2d",
-      "description": "An unofficial skill for Codex and Claude Code that turns a single illustration into a Live2D model with expressions, gestures and motion previews.",
-      "language": "Python",
-      "stars": 51,
-      "forks": 6,
-      "topics": [],
-      "created_at": "2026-12-15T00:29:01Z",
-      "pushed_at": "2026-12-16T06:58:26Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/353147302?v=4"
-    },
-    {
       "id": 1497356673,
       "full_name": "atharva557/teach-me-everything",
       "html_url": "https://github.com/atharva557/teach-me-everything",
       "description": "A Claude skill that turns any topic or study material into an interactive, textbook-style study book: one HTML file for phone and PC.",
       "language": "HTML",
-      "stars": 48,
-      "forks": 2,
+      "stars": 61,
+      "forks": 3,
       "topics": [
         "claude",
         "claude-skill",
@@ -307,21 +294,8 @@
         "study"
       ],
       "created_at": "2026-12-15T06:22:23Z",
-      "pushed_at": "2026-12-21T19:22:40Z",
+      "pushed_at": "2026-12-22T02:09:12Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/200058370?v=4"
-    },
-    {
-      "id": 1497055079,
-      "full_name": "pedrambuilds/youtube-agent-skill",
-      "html_url": "https://github.com/pedrambuilds/youtube-agent-skill",
-      "description": "Twelve Claude skills that run your YouTube channel with you: scripts, titles, thumbnails, Shorts, replies, chapters, and a Studio trick that finds where people stop watching.",
-      "language": "Python",
-      "stars": 47,
-      "forks": 15,
-      "topics": [],
-      "created_at": "2026-12-15T00:09:12Z",
-      "pushed_at": "2026-12-15T03:38:22Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/367956762?v=4"
     },
     {
       "id": 1504059929,
@@ -329,7 +303,7 @@
       "html_url": "https://github.com/gouzikit/claude-defender",
       "description": "Claude / Claude Code multi-account anti-ban & isolation Agent Skill + zero-dep CLI (Fail-Closed gate, static ISP ports, Clash DNS/IPv6 shield, Docker/VM/VPS installers & HTML audit dashboard). Claude多账号防封隔离工具",
       "language": "JavaScript",
-      "stars": 47,
+      "stars": 53,
       "forks": 3,
       "topics": [
         "agent-skills",
@@ -404,7 +378,7 @@
         "vfx"
       ],
       "created_at": "2026-12-15T22:08:07Z",
-      "pushed_at": "2026-12-21T15:57:14Z",
+      "pushed_at": "2026-12-22T04:27:05Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/272905738?v=4"
     },
     {
@@ -421,25 +395,12 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/271438406?v=4"
     },
     {
-      "id": 1500140463,
-      "full_name": "Weifeng2Wu/paper-story",
-      "html_url": "https://github.com/Weifeng2Wu/paper-story",
-      "description": "A Claude skill for writing ML papers, distilled from 2,444 oral and spotlight papers at AAAI, ACL, CVPR, ICLR and ICML 2026.",
-      "language": "Python",
-      "stars": 23,
-      "forks": 1,
-      "topics": [],
-      "created_at": "2026-12-17T04:15:16Z",
-      "pushed_at": "2026-12-17T06:57:58Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/114115539?v=4"
-    },
-    {
       "id": 1502788838,
       "full_name": "newbeeyu/code-history-short",
       "html_url": "https://github.com/newbeeyu/code-history-short",
       "description": "Claude Code skill: draw vertical history animation shorts entirely in code (no video or image models). 用代码画竖屏历史动画短片。",
       "language": "Python",
-      "stars": 22,
+      "stars": 23,
       "forks": 3,
       "topics": [
         "animation",
@@ -455,13 +416,26 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/264292241?v=4"
     },
     {
+      "id": 1500140463,
+      "full_name": "Weifeng2Wu/paper-story",
+      "html_url": "https://github.com/Weifeng2Wu/paper-story",
+      "description": "A Claude skill for writing ML papers, distilled from 2,444 oral and spotlight papers at AAAI, ACL, CVPR, ICLR and ICML 2026.",
+      "language": "Python",
+      "stars": 23,
+      "forks": 1,
+      "topics": [],
+      "created_at": "2026-12-17T04:15:16Z",
+      "pushed_at": "2026-12-17T06:57:58Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/114115539?v=4"
+    },
+    {
       "id": 1499321682,
       "full_name": "usmanmahfooz/claude-3d-animator",
       "html_url": "https://github.com/usmanmahfooz/claude-3d-animator",
       "description": "Claude skill for AI 3D animation: Claude writes, renders and scores 3D videos in plain C++. No Blender. 30 styles incl. cel shading, claymation, pixel art, low-poly. Shorts, Reels, music in code.",
       "language": "C++",
-      "stars": 19,
-      "forks": 6,
+      "stars": 20,
+      "forks": 7,
       "topics": [
         "3d-animation",
         "3d-rendering",
@@ -517,8 +491,21 @@
         "rust-lang"
       ],
       "created_at": "2026-12-16T23:50:39Z",
-      "pushed_at": "2026-12-19T10:08:56Z",
+      "pushed_at": "2026-12-22T04:01:09Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/48859730?v=4"
+    },
+    {
+      "id": 1505178021,
+      "full_name": "Shouzhuo03/Shouzhuo-Cursor-Skill",
+      "html_url": "https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill",
+      "description": "适用于 Codex、Claude Code、Antigravity 等 Agent 的鼠标动效 Skill，既能优化已有动画，也能为新动画添加灵动的鼠标。",
+      "language": "JavaScript",
+      "stars": 15,
+      "forks": 2,
+      "topics": [],
+      "created_at": "2026-12-21T05:25:17Z",
+      "pushed_at": "2026-12-21T08:48:58Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/202677043?v=4"
     },
     {
       "id": 1498320818,
@@ -542,6 +529,25 @@
       "created_at": "2026-12-15T20:23:21Z",
       "pushed_at": "2026-12-19T02:37:56Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/125163192?v=4"
+    },
+    {
+      "id": 1502373121,
+      "full_name": "Derrick-Derrickson/aether",
+      "html_url": "https://github.com/Derrick-Derrickson/aether",
+      "description": "Aether: a schematic style guide for modern electronics designs (PDF + Claude agent skill)",
+      "language": "Python",
+      "stars": 12,
+      "forks": 0,
+      "topics": [
+        "claude-skill",
+        "electronics",
+        "kicad",
+        "schematic",
+        "style-guide"
+      ],
+      "created_at": "2026-12-18T17:49:12Z",
+      "pushed_at": "2026-12-18T18:11:24Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/18730490?v=4"
     },
     {
       "id": 1500560189,
@@ -592,7 +598,7 @@
         "tools"
       ],
       "created_at": "2026-12-20T20:59:16Z",
-      "pushed_at": "2026-12-20T20:59:26Z",
+      "pushed_at": "2026-12-22T03:43:29Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/272183376?v=4"
     },
     {
@@ -616,23 +622,36 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/197370482?v=4"
     },
     {
-      "id": 1502373121,
-      "full_name": "Derrick-Derrickson/aether",
-      "html_url": "https://github.com/Derrick-Derrickson/aether",
-      "description": "Aether: a schematic style guide for modern electronics designs (PDF + Claude agent skill)",
-      "language": "Python",
+      "id": 1504038667,
+      "full_name": "sidhanshumonga/uxe-skills",
+      "html_url": "https://github.com/sidhanshumonga/uxe-skills",
+      "description": "CSS micro-interactions and motion skills for AI coding agents: a Claude Code plugin and Agent Skill with 100+ accessible, GPU-friendly UI animations, motion rules, an animation linter and a motion performance check. Live demos at uxe.fyi/skills",
+      "language": "JavaScript",
       "stars": 11,
       "forks": 0,
       "topics": [
-        "claude-skill",
-        "electronics",
-        "kicad",
-        "schematic",
-        "style-guide"
+        "accessibility",
+        "agent-skills",
+        "ai-coding-agent",
+        "animation",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-skills",
+        "css-animations",
+        "frontend",
+        "micro-interactions",
+        "motion-design",
+        "prefers-reduced-motion",
+        "react",
+        "swiftui",
+        "tailwindcss",
+        "ui",
+        "ui-animation",
+        "ux"
       ],
-      "created_at": "2026-12-18T17:49:12Z",
-      "pushed_at": "2026-12-18T18:11:24Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/18730490?v=4"
+      "created_at": "2026-12-20T06:09:00Z",
+      "pushed_at": "2026-12-22T04:27:31Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/24932914?v=4"
     },
     {
       "id": 1498205340,
@@ -653,6 +672,47 @@
       "created_at": "2026-12-15T18:34:52Z",
       "pushed_at": "2026-12-17T17:42:23Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/245157387?v=4"
+    },
+    {
+      "id": 1504753017,
+      "full_name": "JoasASantos/Defensive-AI-Agents-Prompts",
+      "html_url": "https://github.com/JoasASantos/Defensive-AI-Agents-Prompts",
+      "description": "Vendor-neutral blue-team skills for AI agents (Claude Code, OpenCode, Codex): SOC N1/N2 automation, response actions, threat hunting, DFIR, dashboards and 80 vendor MCP/API integrations",
+      "language": "HTML",
+      "stars": 11,
+      "forks": 1,
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "blue-team",
+        "claude-code",
+        "codex",
+        "cybersecurity",
+        "detection-engineering",
+        "dfir",
+        "incident-response",
+        "mcp",
+        "opencode",
+        "security-automation",
+        "soc",
+        "threat-hunting"
+      ],
+      "created_at": "2026-12-20T19:31:04Z",
+      "pushed_at": "2026-12-20T19:32:41Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/34966120?v=4"
+    },
+    {
+      "id": 1501562926,
+      "full_name": "maverickmaltin/marketplace-skill",
+      "html_url": "https://github.com/maverickmaltin/marketplace-skill",
+      "description": "Thirteen free Claude skills that sell your stuff on Facebook Marketplace: listings from your photos, prices from real sales, studio photos, and a negotiator that answers every buyer and books the pickup. Free, MIT.",
+      "language": "Python",
+      "stars": 10,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-12-18T04:52:54Z",
+      "pushed_at": "2026-12-20T05:19:00Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/275549090?v=4"
     },
     {
       "id": 1503807570,
@@ -681,62 +741,6 @@
       "created_at": "2026-12-19T23:51:41Z",
       "pushed_at": "2026-12-20T00:12:47Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/267911600?v=4"
-    },
-    {
-      "id": 1497061654,
-      "full_name": "210nacho/rhino-technical-drawing-skill",
-      "html_url": "https://github.com/210nacho/rhino-technical-drawing-skill",
-      "description": "Claude skill that turns Rhino 3D models into technical drawings: Make2D views, thick outlines, consistent three-tone fills, gradients, dimensions and print frames.",
-      "language": "Python",
-      "stars": 10,
-      "forks": 0,
-      "topics": [
-        "claude",
-        "claude-code",
-        "claude-skill",
-        "claude-skills",
-        "desing",
-        "rhino",
-        "rhino3d",
-        "rhino8",
-        "rhinoceros-3d",
-        "technical-writing"
-      ],
-      "created_at": "2026-12-15T00:17:39Z",
-      "pushed_at": "2026-12-18T00:25:07Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/368342087?v=4"
-    },
-    {
-      "id": 1504038667,
-      "full_name": "sidhanshumonga/uxe-skills",
-      "html_url": "https://github.com/sidhanshumonga/uxe-skills",
-      "description": "CSS micro-interactions and motion skills for AI coding agents: a Claude Code plugin and Agent Skill with 100+ accessible, GPU-friendly UI animations, motion rules, an animation linter and a motion performance check. Live demos at uxe.fyi/skills",
-      "language": "JavaScript",
-      "stars": 10,
-      "forks": 0,
-      "topics": [
-        "accessibility",
-        "agent-skills",
-        "ai-coding-agent",
-        "animation",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "css-animations",
-        "frontend",
-        "micro-interactions",
-        "motion-design",
-        "prefers-reduced-motion",
-        "react",
-        "swiftui",
-        "tailwindcss",
-        "ui",
-        "ui-animation",
-        "ux"
-      ],
-      "created_at": "2026-12-20T06:09:00Z",
-      "pushed_at": "2026-12-21T12:33:19Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/24932914?v=4"
     },
     {
       "id": 1499274421,
@@ -823,34 +827,6 @@
       "created_at": "2026-12-20T20:17:33Z",
       "pushed_at": "2026-12-21T22:35:41Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/207276209?v=4"
-    },
-    {
-      "id": 1504753017,
-      "full_name": "JoasASantos/Defensive-AI-Agents-Prompts",
-      "html_url": "https://github.com/JoasASantos/Defensive-AI-Agents-Prompts",
-      "description": "Vendor-neutral blue-team skills for AI agents (Claude Code, OpenCode, Codex): SOC N1/N2 automation, response actions, threat hunting, DFIR, dashboards and 80 vendor MCP/API integrations",
-      "language": "HTML",
-      "stars": 9,
-      "forks": 0,
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "blue-team",
-        "claude-code",
-        "codex",
-        "cybersecurity",
-        "detection-engineering",
-        "dfir",
-        "incident-response",
-        "mcp",
-        "opencode",
-        "security-automation",
-        "soc",
-        "threat-hunting"
-      ],
-      "created_at": "2026-12-20T19:31:04Z",
-      "pushed_at": "2026-12-20T19:32:41Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/34966120?v=4"
     },
     {
       "id": 1505664112,
@@ -955,19 +931,6 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/76278317?v=4"
     },
     {
-      "id": 1505178021,
-      "full_name": "Shouzhuo03/Shouzhuo-Cursor-Skill",
-      "html_url": "https://github.com/Shouzhuo03/Shouzhuo-Cursor-Skill",
-      "description": "适用于 Codex、Claude Code、Antigravity 等 Agent 的鼠标动效 Skill，既能优化已有动画，也能为新动画添加灵动的鼠标。",
-      "language": "JavaScript",
-      "stars": 7,
-      "forks": 1,
-      "topics": [],
-      "created_at": "2026-12-21T05:25:17Z",
-      "pushed_at": "2026-12-21T08:48:58Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/202677043?v=4"
-    },
-    {
       "id": 1504569270,
       "full_name": "Skan22/flydeck",
       "html_url": "https://github.com/Skan22/flydeck",
@@ -1030,40 +993,6 @@
       "created_at": "2026-12-16T06:32:08Z",
       "pushed_at": "2026-12-19T03:13:00Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/260200745?v=4"
-    },
-    {
-      "id": 1497231376,
-      "full_name": "Wangnov/skydive-cli",
-      "html_url": "https://github.com/Wangnov/skydive-cli",
-      "description": "Let any AI agent use OpenAI Skydive. Cross-platform CLI and Agent Skill for macOS and Windows x64. One-prompt installation for Codex, Claude Code, Antigravity and more.",
-      "language": "C#",
-      "stars": 7,
-      "forks": 1,
-      "topics": [
-        "accessibility",
-        "agent-skill",
-        "agent-skills",
-        "ai-agents",
-        "antigravity",
-        "claude-code",
-        "cli",
-        "codex",
-        "computer-use",
-        "desktop-automation",
-        "macos",
-        "macos-automation",
-        "openai",
-        "openai-skydive",
-        "screenshot",
-        "skydive",
-        "skydive-cli",
-        "sqlite",
-        "swift",
-        "windows"
-      ],
-      "created_at": "2026-12-15T03:53:16Z",
-      "pushed_at": "2026-12-19T17:55:22Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/48670012?v=4"
     },
     {
       "id": 1498264236,
@@ -1191,6 +1120,25 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/95406432?v=4"
     },
     {
+      "id": 1505547953,
+      "full_name": "NajmiHamdi/mesin-viral",
+      "html_url": "https://github.com/NajmiHamdi/mesin-viral",
+      "description": "⚡ Mesin Viral — taip cerita, keluar video animasi. Claude Code skill to direct animated short videos: story first, script approval, one voice take, sample shot, measured QA. BM + English.",
+      "language": "Python",
+      "stars": 6,
+      "forks": 0,
+      "topics": [
+        "animation",
+        "claude-code",
+        "claude-skills",
+        "malaysia",
+        "video"
+      ],
+      "created_at": "2026-12-21T11:29:14Z",
+      "pushed_at": "2026-12-21T11:36:42Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/59077004?v=4"
+    },
+    {
       "id": 1500603137,
       "full_name": "ibrahimsn98/artio",
       "html_url": "https://github.com/ibrahimsn98/artio",
@@ -1263,6 +1211,32 @@
       "created_at": "2026-12-16T16:33:21Z",
       "pushed_at": "2026-12-16T16:33:54Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/275787065?v=4"
+    },
+    {
+      "id": 1504023104,
+      "full_name": "coder-kuttappan/skills",
+      "html_url": "https://github.com/coder-kuttappan/skills",
+      "description": "Free, reusable skills (instruction files) for Claude and other AI assistants.",
+      "language": null,
+      "stars": 5,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-12-20T05:45:22Z",
+      "pushed_at": "2026-12-21T19:35:25Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/228891620?v=4"
+    },
+    {
+      "id": 1504680300,
+      "full_name": "sakshamj0304/lyrics-styles",
+      "html_url": "https://github.com/sakshamj0304/lyrics-styles",
+      "description": "Claude Code skill: 26 lyric-video style recipes",
+      "language": null,
+      "stars": 5,
+      "forks": 0,
+      "topics": [],
+      "created_at": "2026-12-20T18:08:38Z",
+      "pushed_at": "2026-12-20T18:08:43Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/168175760?v=4"
     }
   ],
   "top": [
@@ -1272,8 +1246,8 @@
       "html_url": "https://github.com/affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
       "language": "JavaScript",
-      "stars": 326285,
-      "forks": 47649,
+      "stars": 326401,
+      "forks": 47664,
       "topics": [
         "ai-agents",
         "anthropic",
@@ -1285,7 +1259,7 @@
         "productivity"
       ],
       "created_at": "2026-01-18T00:51:51Z",
-      "pushed_at": "2026-12-21T17:24:16Z",
+      "pushed_at": "2026-12-22T00:03:02Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/124439313?v=4"
     },
     {
@@ -1294,8 +1268,8 @@
       "html_url": "https://github.com/multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
       "language": null,
-      "stars": 242433,
-      "forks": 24132,
+      "stars": 242495,
+      "forks": 24142,
       "topics": [],
       "created_at": "2026-01-27T03:53:13Z",
       "pushed_at": "2026-04-20T10:05:04Z",
@@ -1307,8 +1281,8 @@
       "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "language": "Python",
-      "stars": 166459,
-      "forks": 17444,
+      "stars": 166539,
+      "forks": 17452,
       "topics": [
         "ai-skills",
         "antigravity",
@@ -1331,7 +1305,7 @@
         "windsurf-ai"
       ],
       "created_at": "2025-11-30T11:36:31Z",
-      "pushed_at": "2026-12-21T19:05:57Z",
+      "pushed_at": "2026-12-22T01:05:36Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/246974152?v=4"
     },
     {
@@ -1340,8 +1314,8 @@
       "html_url": "https://github.com/Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
       "language": "Python",
-      "stars": 163603,
-      "forks": 15825,
+      "stars": 163667,
+      "forks": 15829,
       "topics": [
         "ai-agents",
         "antigravity",
@@ -1374,8 +1348,8 @@
       "html_url": "https://github.com/JuliusBrussee/caveman",
       "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
       "language": "Go",
-      "stars": 128057,
-      "forks": 7510,
+      "stars": 128111,
+      "forks": 7515,
       "topics": [
         "ai",
         "anthropic",
@@ -1398,8 +1372,8 @@
       "html_url": "https://github.com/tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
       "language": "JavaScript",
-      "stars": 113012,
-      "forks": 7776,
+      "stars": 113076,
+      "forks": 7781,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1423,7 +1397,7 @@
         "visualization"
       ],
       "created_at": "2026-04-15T05:27:37Z",
-      "pushed_at": "2026-12-21T05:20:11Z",
+      "pushed_at": "2026-12-22T02:34:23Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/53142663?v=4"
     },
     {
@@ -1432,8 +1406,8 @@
       "html_url": "https://github.com/blader/humanizer",
       "description": "Agent skill that removes signs of AI-generated writing from text",
       "language": "Python",
-      "stars": 83252,
-      "forks": 6644,
+      "stars": 83320,
+      "forks": 6650,
       "topics": [
         "agent-skills",
         "ai-humanizer",
@@ -1459,8 +1433,8 @@
       "html_url": "https://github.com/ComposioHQ/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows",
       "language": "Python",
-      "stars": 82037,
-      "forks": 10474,
+      "stars": 82045,
+      "forks": 10480,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1490,8 +1464,8 @@
       "html_url": "https://github.com/Nutlope/hallmark",
       "description": "Anti-AI-slop design skill for Claude Code, Cursor, and Codex.",
       "language": "CSS",
-      "stars": 71910,
-      "forks": 4171,
+      "stars": 71942,
+      "forks": 4173,
       "topics": [],
       "created_at": "2026-04-27T20:47:10Z",
       "pushed_at": "2026-11-11T11:56:16Z",
@@ -1503,8 +1477,8 @@
       "html_url": "https://github.com/coreyhaines31/marketingskills",
       "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
       "language": "JavaScript",
-      "stars": 67626,
-      "forks": 10143,
+      "stars": 67660,
+      "forks": 10150,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1528,7 +1502,7 @@
         "skill-md"
       ],
       "created_at": "2026-01-15T19:45:23Z",
-      "pushed_at": "2026-12-21T20:50:24Z",
+      "pushed_at": "2026-12-22T00:21:22Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/34802794?v=4"
     },
     {
@@ -1537,8 +1511,8 @@
       "html_url": "https://github.com/Imbad0202/academic-research-skills",
       "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
       "language": "Python",
-      "stars": 61408,
-      "forks": 4660,
+      "stars": 61427,
+      "forks": 4662,
       "topics": [
         "academic-pipeline",
         "academic-writing",
@@ -1550,7 +1524,7 @@
         "prompt-engineering"
       ],
       "created_at": "2026-02-26T06:31:01Z",
-      "pushed_at": "2026-12-21T14:53:01Z",
+      "pushed_at": "2026-12-22T04:02:40Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/132531341?v=4"
     },
     {
@@ -1559,8 +1533,8 @@
       "html_url": "https://github.com/K-Dense-AI/scientific-agent-skills",
       "description": "Turn any AI agent into an AI Scientist. The #1 Agent Skills library for science, used by 250,000+ scientists worldwide. 177 ready-to-use validated skills plus 100+ scientific databases covering biology, chemistry, medicine, and drug discovery. Compatible with Cursor, Claude Code, Codex, Pi, Antigravity, and the open Agent Skills standard.",
       "language": "Python",
-      "stars": 61250,
-      "forks": 5332,
+      "stars": 61285,
+      "forks": 5336,
       "topics": [
         "agent-skills",
         "ai-scientist",
@@ -1590,7 +1564,7 @@
       "html_url": "https://github.com/hesreallyhim/awesome-claude-code",
       "description": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppable team at Anthropic PBC (no affiliation). A delectable showcase of top tier skills, ambidextrous agents, scintillating status lines, top notch developer tooling, and also we have plugins",
       "language": "Python",
-      "stars": 60487,
+      "stars": 60507,
       "forks": 5112,
       "topics": [
         "agent-skills",
@@ -1614,7 +1588,7 @@
         "llm"
       ],
       "created_at": "2025-04-19T20:55:59Z",
-      "pushed_at": "2026-12-21T21:05:17Z",
+      "pushed_at": "2026-12-22T03:07:04Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/172150522?v=4"
     },
     {
@@ -1623,8 +1597,8 @@
       "html_url": "https://github.com/obsidianmd/obsidian-skills",
       "description": "Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.",
       "language": "Shell",
-      "stars": 59531,
-      "forks": 4128,
+      "stars": 59546,
+      "forks": 4129,
       "topics": [
         "agents",
         "agentskills",
@@ -1657,8 +1631,8 @@
       "html_url": "https://github.com/sickn33/agentic-awesome-skills",
       "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
       "language": "Python",
-      "stars": 53421,
-      "forks": 7698,
+      "stars": 53596,
+      "forks": 7719,
       "topics": [
         "agent-skills",
         "agentic-skills",
@@ -1691,8 +1665,8 @@
       "html_url": "https://github.com/zhayujie/CowAgent",
       "description": "Open-source personal AI assistant & Agent Harness. Plans tasks, runs tools and skills, self-evolves with memory and knowledge. Multi-agent, multi-model, multi-channel. Lightweight, extensible, one-line install.",
       "language": "Python",
-      "stars": 48445,
-      "forks": 10484,
+      "stars": 48449,
+      "forks": 10483,
       "topics": [
         "ai",
         "ai-agent",
@@ -1722,7 +1696,7 @@
       "html_url": "https://github.com/LibreChat-AI/LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "language": "TypeScript",
-      "stars": 48439,
+      "stars": 48445,
       "forks": 9989,
       "topics": [
         "agentic-ai",
@@ -1747,7 +1721,7 @@
         "skills"
       ],
       "created_at": "2023-02-12T01:06:52Z",
-      "pushed_at": "2026-12-21T23:19:57Z",
+      "pushed_at": "2026-12-22T04:35:59Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/169401942?v=4"
     },
     {
@@ -1756,8 +1730,8 @@
       "html_url": "https://github.com/zhaoxuya520/reverse-skill",
       "description": "Reverse Engineering / Authorized Penetration Testing / Security Research Skill Router Pack AI-powered routing + On-demand toolchain bootstrapping + Self-evolving knowledge base  Supports Claude Code, Kiro, Cursor, Cline, and other AI coding clients 逆向/渗透/安全技能路由包 - AI 自动路由 + 按需自举工具链 + 自动进化经验库 | 支持 Claude Code / Kiro / Cursor / Cline 等代码 AI 客户端",
       "language": "PowerShell",
-      "stars": 46680,
-      "forks": 7041,
+      "stars": 46691,
+      "forks": 7042,
       "topics": [],
       "created_at": "2026-05-13T14:37:57Z",
       "pushed_at": "2026-12-20T03:20:13Z",
@@ -1769,8 +1743,8 @@
       "html_url": "https://github.com/wshobson/agents",
       "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
       "language": "Python",
-      "stars": 44010,
-      "forks": 4649,
+      "stars": 44014,
+      "forks": 4650,
       "topics": [
         "agent-skills",
         "agentic-ai",
@@ -1803,8 +1777,8 @@
       "html_url": "https://github.com/Donchitos/Claude-Code-Game-Studios",
       "description": "Turn Claude Code into a full game dev studio — 49 AI agents, 75 workflow skills, and a complete coordination system mirroring real studio hierarchy.",
       "language": "Shell",
-      "stars": 43951,
-      "forks": 5839,
+      "stars": 43962,
+      "forks": 5841,
       "topics": [
         "ai-agents",
         "ai-assisted-development",
@@ -1829,8 +1803,8 @@
       "html_url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": 40172,
-      "forks": 3500,
+      "stars": 40210,
+      "forks": 3501,
       "topics": [
         "ai-security",
         "anthropic",
@@ -1850,7 +1824,7 @@
         "web-security"
       ],
       "created_at": "2026-05-05T11:22:32Z",
-      "pushed_at": "2026-12-21T04:29:51Z",
+      "pushed_at": "2026-12-22T04:29:36Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/49252733?v=4"
     },
     {
@@ -1859,8 +1833,8 @@
       "html_url": "https://github.com/VoltAgent/claude-code-skills",
       "description": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
       "language": null,
-      "stars": 38438,
-      "forks": 4557,
+      "stars": 38444,
+      "forks": 4556,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1885,7 +1859,7 @@
       "html_url": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills",
       "description": "817 structured cybersecurity skills for AI agents · Mapped to 6 frameworks: MITRE ATT&CK, NIST CSF 2.0, MITRE ATLAS, D3FEND, NIST AI RMF & MITRE F3 (Fight Fraud) · agentskills.io standard · Works with Claude Code, GitHub Copilot, Codex CLI, Cursor, Gemini CLI & 20+ platforms · 29 security domains · Apache 2.0",
       "language": "Python",
-      "stars": 37953,
+      "stars": 37959,
       "forks": 4670,
       "topics": [
         "ai-agents",
@@ -1919,8 +1893,8 @@
       "html_url": "https://github.com/AgriciDaniel/claude-seo",
       "description": "Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.",
       "language": "Python",
-      "stars": 36500,
-      "forks": 4773,
+      "stars": 36512,
+      "forks": 4775,
       "topics": [
         "ai",
         "ai-seo",
@@ -1940,8 +1914,8 @@
       "html_url": "https://github.com/davila7/claude-code-templates",
       "description": "Open-source registry and CLI for Claude Code components: agents, commands, skills, hooks, MCPs, settings and mods",
       "language": "Python",
-      "stars": 35161,
-      "forks": 4444,
+      "stars": 35165,
+      "forks": 4448,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -1955,7 +1929,7 @@
         "registry"
       ],
       "created_at": "2025-07-04T01:26:26Z",
-      "pushed_at": "2026-12-21T04:20:00Z",
+      "pushed_at": "2026-12-22T03:50:59Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/6216945?v=4"
     },
     {
@@ -1964,7 +1938,7 @@
       "html_url": "https://github.com/zarazhangrui/frontend-slides",
       "description": "Create beautiful slides on the web using a coding agent's frontend skills",
       "language": "JavaScript",
-      "stars": 34876,
+      "stars": 34895,
       "forks": 2632,
       "topics": [
         "ai-slides",
@@ -1983,13 +1957,26 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/153693696?v=4"
     },
     {
+      "id": 1438623288,
+      "full_name": "heydamir/unslop",
+      "html_url": "https://github.com/heydamir/unslop",
+      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
+      "language": "JavaScript",
+      "stars": 32699,
+      "forks": 2203,
+      "topics": [],
+      "created_at": "2026-10-29T15:41:21Z",
+      "pushed_at": "2026-12-18T15:01:16Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/97800728?v=4"
+    },
+    {
       "id": 1215145625,
       "full_name": "alchaincyf/huashu-design",
       "html_url": "https://github.com/alchaincyf/huashu-design",
       "description": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
       "language": "HTML",
-      "stars": 32656,
-      "forks": 3384,
+      "stars": 32668,
+      "forks": 3383,
       "topics": [
         "agent-skills",
         "ai-design",
@@ -2017,26 +2004,13 @@
       "owner_avatar": "https://avatars.githubusercontent.com/u/127714341?v=4"
     },
     {
-      "id": 1438623288,
-      "full_name": "heydamir/unslop",
-      "html_url": "https://github.com/heydamir/unslop",
-      "description": "A Claude skill that turns vibecoded, AI-looking UI into a designed interface",
-      "language": "JavaScript",
-      "stars": 32637,
-      "forks": 2202,
-      "topics": [],
-      "created_at": "2026-10-29T15:41:21Z",
-      "pushed_at": "2026-12-18T15:01:16Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/97800728?v=4"
-    },
-    {
       "id": 1079084637,
       "full_name": "alirezarezvani/claude-skills",
       "html_url": "https://github.com/alirezarezvani/claude-skills",
       "description": "410 Claude Code skills & agent skills & plugins (120+ Agents, custom commands, 410+ skills, customizable references, scripts)for Claude Code, Codex, Gemini CLI, Cursor, and 8 more coding agents — engineering, marketing, product, compliance, C-level advisory, research, business operations, commercial & finance, and your daily productivity skills.",
       "language": "Python",
-      "stars": 31520,
-      "forks": 4288,
+      "stars": 31524,
+      "forks": 4286,
       "topics": [
         "agent-plugins",
         "agent-skills",
@@ -2069,8 +2043,8 @@
       "html_url": "https://github.com/NVIDIA/SkillSpector",
       "description": "Security scanner for AI agent skills. Detect vulnerabilities, malicious patterns, security risks, prompt injection, data exfiltration, and supply-chain risks in Claude Code, Codex, and MCP skills before you install them.",
       "language": "Python",
-      "stars": 30258,
-      "forks": 2785,
+      "stars": 30284,
+      "forks": 2789,
       "topics": [
         "agent-security",
         "agent-skills",
@@ -2094,8 +2068,8 @@
       "html_url": "https://github.com/OthmanAdi/planning-with-files",
       "description": "Planning with Files (PWF) is a Markdown planning skill for AI coding agents. Resume work after a context reset, keep parallel tasks separate and record what was tested. Works with Claude Code, Codex, Cursor, OpenCode, GitHub Copilot, Hermes Agent and Pi.",
       "language": "Shell",
-      "stars": 28710,
-      "forks": 2370,
+      "stars": 28714,
+      "forks": 2371,
       "topics": [
         "agent-skills",
         "autonomous-agents",
@@ -2128,8 +2102,8 @@
       "html_url": "https://github.com/Vincentwei1021/video-shotcraft",
       "description": "AI video skill for Claude Code & Codex — cinematic, editable product promos with Remotion: 124 shot recipe cards, 150 motion previews, beat sync, sound design, Motion Workbench & JianYing (CapCut CN) export.",
       "language": "TypeScript",
-      "stars": 28275,
-      "forks": 2566,
+      "stars": 28306,
+      "forks": 2567,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2156,7 +2130,7 @@
       "html_url": "https://github.com/op7418/Humanizer-zh",
       "description": "Humanizer 的汉化版本，Claude Code Skills，旨在消除文本中 AI 生成的痕迹。",
       "language": "Python",
-      "stars": 25348,
+      "stars": 25365,
       "forks": 1549,
       "topics": [],
       "created_at": "2026-01-19T04:23:44Z",
@@ -2169,8 +2143,8 @@
       "html_url": "https://github.com/KKKKhazix/khazix-skills",
       "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
       "language": "Python",
-      "stars": 24406,
-      "forks": 2519,
+      "stars": 24417,
+      "forks": 2520,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2192,8 +2166,8 @@
       "html_url": "https://github.com/liyupi/ai-guide",
       "description": "程序员鱼皮的 AI 资源大全 + Vibe Coding 零基础教程，分享 OpenClaw 保姆级教程、大模型玩法（DeepSeek / GPT / Gemini / Claude / GLM）、最新 AI 资讯、Prompt 提示词大全、AI 知识百科（Agent Skills / RAG / MCP / A2A）、AI 编程教程（Harness Engineering）、AI 工具用法（Cursor / Claude Code / TRAE / Codex / Copilot）、AI 开发框架教程（Spring AI / LangChain）、AI 产品变现指南，帮你快速掌握 AI 技术，走在时代前沿。本项目为开源文档 aiguide，已升级为鱼皮 AI 导航网站",
       "language": "JavaScript",
-      "stars": 23114,
-      "forks": 2509,
+      "stars": 23121,
+      "forks": 2510,
       "topics": [
         "ai",
         "ai-agent",
@@ -2226,8 +2200,8 @@
       "html_url": "https://github.com/wanshuiyin/Auto-claude-code-research-in-sleep",
       "description": "ARIS ⚔️ (Auto-Research-In-Sleep) — Lightweight Markdown-only skills for autonomous ML research: cross-model review loops, idea discovery, and experiment automation. No framework, no lock-in — works with Claude Code, Codex, OpenClaw, or any LLM agent.",
       "language": "Python",
-      "stars": 21143,
-      "forks": 1670,
+      "stars": 21161,
+      "forks": 1673,
       "topics": [
         "ai-research",
         "ai-tools",
@@ -2260,7 +2234,7 @@
       "html_url": "https://github.com/teng-lin/notebooklm-py",
       "description": "Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabilities the web UI doesn't expose—via Python, CLI, and AI agents like Claude Code, Codex, and OpenClaw.",
       "language": "Python",
-      "stars": 20632,
+      "stars": 20633,
       "forks": 2717,
       "topics": [
         "agentic-skill",
@@ -2288,8 +2262,8 @@
       "html_url": "https://github.com/google-labs-code/stitch-skills",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
       "language": "TypeScript",
-      "stars": 18653,
-      "forks": 1658,
+      "stars": 18671,
+      "forks": 1659,
       "topics": [],
       "created_at": "2026-01-16T17:17:17Z",
       "pushed_at": "2026-12-21T19:22:55Z",
@@ -2301,8 +2275,8 @@
       "html_url": "https://github.com/kajisho5/ffmpeg-skill",
       "description": "Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.",
       "language": "Python",
-      "stars": 18385,
-      "forks": 1384,
+      "stars": 18429,
+      "forks": 1387,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -2326,7 +2300,7 @@
         "whisper"
       ],
       "created_at": "2026-09-03T14:33:38Z",
-      "pushed_at": "2026-12-19T14:31:18Z",
+      "pushed_at": "2026-12-22T04:21:17Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/20648875?v=4"
     },
     {
@@ -2335,8 +2309,8 @@
       "html_url": "https://github.com/nidhinjs/prompt-master",
       "description": "A Claude skill that writes the accurate prompts for any AI tool. Zero tokens or credits wasted. Full context and memory retention",
       "language": null,
-      "stars": 17324,
-      "forks": 1970,
+      "stars": 17334,
+      "forks": 1974,
       "topics": [
         "claude-ai",
         "claude-skills",
@@ -2353,8 +2327,8 @@
       "html_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
       "description": "Game dev agent skills for Claude Code, Codex, Cursor and more. 82 game development skills for Godot, Unity, Unreal, Bevy, Phaser, three.js, Roblox and 5 more engines, with a router that picks what your project needs. Game Loop turns a rough idea into a playable game and refines it through playtests.",
       "language": "Python",
-      "stars": 17076,
-      "forks": 1830,
+      "stars": 17129,
+      "forks": 1837,
       "topics": [
         "agent-skills",
         "awesome-list",
@@ -2387,7 +2361,7 @@
       "html_url": "https://github.com/ConardLi/garden-skills",
       "description": "ConardLi's open-source Skills collection, featuring web design, knowledge retrieval, image generation, and more.",
       "language": "JavaScript",
-      "stars": 17024,
+      "stars": 17032,
       "forks": 1878,
       "topics": [
         "agent",
@@ -2407,7 +2381,7 @@
       "html_url": "https://github.com/wasp-lang/open-saas",
       "description": "A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.",
       "language": "TypeScript",
-      "stars": 16633,
+      "stars": 16634,
       "forks": 2002,
       "topics": [
         "ai",
@@ -2441,8 +2415,8 @@
       "html_url": "https://github.com/travisvn/awesome-claude-skills",
       "description": "A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code",
       "language": null,
-      "stars": 16161,
-      "forks": 2331,
+      "stars": 16165,
+      "forks": 2330,
       "topics": [
         "agentic-coding",
         "anthropic",
@@ -2494,8 +2468,8 @@
       "html_url": "https://github.com/genspark-ai/genoffice",
       "description": "Free, open-source AI Office suite: Docs, Sheets, Slides, PDF, Markdown and HTML editors with a built-in AI agent, plus a `genoffice` CLI and agent skill so Claude Code, Codex and Cursor can create and edit real .docx/.xlsx/.pptx files locally. Bring your own key. macOS, Windows & Linux.",
       "language": "TypeScript",
-      "stars": 15598,
-      "forks": 2070,
+      "stars": 15629,
+      "forks": 2072,
       "topics": [
         "ai",
         "ai-agent",
@@ -2519,7 +2493,7 @@
         "xlsx"
       ],
       "created_at": "2026-07-31T09:40:58Z",
-      "pushed_at": "2026-12-21T20:48:21Z",
+      "pushed_at": "2026-12-22T04:04:38Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/242390443?v=4"
     },
     {
@@ -2529,7 +2503,7 @@
       "description": "Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection",
       "language": "Python",
       "stars": 15540,
-      "forks": 1611,
+      "forks": 1612,
       "topics": [
         "ai-tools",
         "ast-parser",
@@ -2560,7 +2534,7 @@
       "html_url": "https://github.com/Orchestra-Research/AI-Research-SKILLs",
       "description": "Comprehensive open-source library of AI research and engineering skills for any AI model. Package the skills and your claude code/codex/gemini agent will be an AI research agent with full horsepower. Maintained by Orchestra Research.",
       "language": "TeX",
-      "stars": 15362,
+      "stars": 15365,
       "forks": 1061,
       "topics": [
         "ai",
@@ -2589,7 +2563,7 @@
       "description": "Self-evolving agent: grows skill tree from 3.3K-line seed, achieving full system control with 6x less token consumption",
       "language": "Python",
       "stars": 14592,
-      "forks": 1692,
+      "forks": 1691,
       "topics": [
         "ai-agent",
         "automation",
@@ -2617,8 +2591,8 @@
       "html_url": "https://github.com/Jakeschincariol/instagram-agent-skill",
       "description": "Thirteen Claude skills that run an Instagram account: Reels off 26 scored hook formulas, a viral research skill, a caption linter, and a humanizer. Free, MIT.",
       "language": "Python",
-      "stars": 14001,
-      "forks": 2229,
+      "stars": 14018,
+      "forks": 2231,
       "topics": [],
       "created_at": "2026-09-13T14:09:50Z",
       "pushed_at": "2026-09-13T14:10:31Z",
@@ -2630,8 +2604,8 @@
       "html_url": "https://github.com/patch-gg/pixelfx",
       "description": "244 pixel art effects, every one a small piece of code. Plus a Claude Code skill to make your own.",
       "language": "JavaScript",
-      "stars": 13594,
-      "forks": 1689,
+      "stars": 13619,
+      "forks": 1692,
       "topics": [
         "agent-skills",
         "animation",
@@ -2652,8 +2626,8 @@
       "html_url": "https://github.com/SnailSploit/Claude-Red",
       "description": "claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.",
       "language": "Python",
-      "stars": 13228,
-      "forks": 1871,
+      "stars": 13249,
+      "forks": 1878,
       "topics": [
         "claude-ai",
         "claude-pt",
@@ -2672,7 +2646,7 @@
       "html_url": "https://github.com/Ryze-AI-Adgent/open-seo-mcp-claude-skills",
       "description": "Claude skills for SEO audits, keyword research, rank tracking, and AI referral analysis using the Ryze AI MCP connector.",
       "language": "Shell",
-      "stars": 13083,
+      "stars": 13086,
       "forks": 432,
       "topics": [
         "ai-seo",
@@ -2706,8 +2680,8 @@
       "html_url": "https://github.com/doorlessai/stickman-video-director",
       "description": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
       "language": "Python",
-      "stars": 13041,
-      "forks": 2152,
+      "stars": 13065,
+      "forks": 2157,
       "topics": [
         "agent-skills",
         "ai-animation-generator",
@@ -2740,8 +2714,8 @@
       "html_url": "https://github.com/Jakeschincariol/day-trader-skill",
       "description": "11 Claude skills for day trading: scan thousands of charts, track breaking news, time every entry and exit, and replay every outcome before you risk a dollar.",
       "language": "Python",
-      "stars": 12895,
-      "forks": 3144,
+      "stars": 12916,
+      "forks": 3147,
       "topics": [
         "backtesting",
         "claude",
@@ -2759,7 +2733,7 @@
       "html_url": "https://github.com/Jeffallan/claude-skills",
       "description": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
       "language": "Python",
-      "stars": 12762,
+      "stars": 12763,
       "forks": 1275,
       "topics": [
         "ai-agents",
@@ -2778,8 +2752,8 @@
       "html_url": "https://github.com/Jakeschincariol/replica-skill",
       "description": "Eleven free Claude skills that clone any app: reverse-engineer it, rebuild it, test it for bugs, then fix what its users hate. Free, MIT.",
       "language": "Python",
-      "stars": 12718,
-      "forks": 2316,
+      "stars": 12729,
+      "forks": 2319,
       "topics": [
         "agent",
         "agent-skills",
@@ -2825,21 +2799,8 @@
         "token-savings"
       ],
       "created_at": "2025-07-06T09:51:27Z",
-      "pushed_at": "2026-12-21T12:56:58Z",
+      "pushed_at": "2026-12-22T02:19:01Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/210160027?v=4"
-    },
-    {
-      "id": 1160693255,
-      "full_name": "zubair-trabzada/geo-seo-claude",
-      "html_url": "https://github.com/zubair-trabzada/geo-seo-claude",
-      "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
-      "language": "Python",
-      "stars": 12429,
-      "forks": 1834,
-      "topics": [],
-      "created_at": "2026-02-18T09:01:07Z",
-      "pushed_at": "2026-12-21T06:34:36Z",
-      "owner_avatar": "https://avatars.githubusercontent.com/u/13802400?v=4"
     },
     {
       "id": 1148744000,
@@ -2847,12 +2808,25 @@
       "html_url": "https://github.com/MengTo/Skills",
       "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
       "language": "HTML",
-      "stars": 12383,
-      "forks": 1355,
+      "stars": 12595,
+      "forks": 1360,
       "topics": [],
       "created_at": "2026-02-03T10:10:55Z",
       "pushed_at": "2026-12-21T09:29:42Z",
       "owner_avatar": "https://avatars.githubusercontent.com/u/1065452?v=4"
+    },
+    {
+      "id": 1160693255,
+      "full_name": "zubair-trabzada/geo-seo-claude",
+      "html_url": "https://github.com/zubair-trabzada/geo-seo-claude",
+      "description": "GEO-first SEO skill for Claude Code. Comprehensive AI search optimization for any website — citability scoring, AI crawler analysis, brand authority, schema markup, platform-specific optimization, and PDF reports.  If you want learn how to sell this to real businesses, check out the skool community",
+      "language": "Python",
+      "stars": 12431,
+      "forks": 1835,
+      "topics": [],
+      "created_at": "2026-02-18T09:01:07Z",
+      "pushed_at": "2026-12-21T06:34:36Z",
+      "owner_avatar": "https://avatars.githubusercontent.com/u/13802400?v=4"
     }
   ]
 }
